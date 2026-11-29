@@ -30,6 +30,7 @@ PYTHONPATH=src python -m padic_nn.experiments.math_oracles
 PYTHONPATH=src python -m padic_nn.experiments.architecture_compare \
   --config configs/experiment_polynomial.yaml
 PYTHONPATH=src python -m padic_nn.experiments.sequence_pilot
+PYTHONPATH=src python -m padic_nn.experiments.tabular_pilot
 ```
 
 The experiment command writes a self-contained run under `results/` with its
@@ -51,9 +52,15 @@ code in an environment without PyTorch, use `experiment_product.yaml` or
 remove `float_controls` from a copied configuration. Installing the package
 is optional: `PYTHONPATH=src` works directly from this repository.
 
-Real-data Stage C, character language modeling, frozen-LLM adapters and
-`Q_p` remain conditional later stages. Sage has an executable optional bridge
+Stage C includes a three-seed UCI Iris comparison with train-only encoding,
+address/digit ablations, a fixed native readout and four real controls.
+Character language modeling, frozen-LLM adapters and `Q_p` remain conditional
+later stages. Sage has an executable optional bridge
 but is unavailable in this environment. See the
 [literature audit](docs/literature_matrix.md),
 [benchmark protocol](docs/benchmark_protocol.md), and
 [hypothesis register](docs/hypothesis_register.md).
+
+The recorded runs and their limitations are summarized in the generated
+[experiment report](docs/experiment_report.md). All seed-level scores,
+checkpoints and configuration hashes are kept under `results/`.

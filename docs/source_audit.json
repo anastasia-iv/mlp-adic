@@ -9,6 +9,7 @@
     "https://github.com/Paul-Lez/Non-Archimedean-Polydisc-Spaces-and-Applications-to-Optimisation": "c1337767be3044f020f3cc1d124820d278d8f83b"
   },
   "external_code_executed": false,
+  "dataset": {"name": "UCI Iris", "record": "https://archive.ics.uci.edu/dataset/53/iris", "file": "https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data", "license": "CC-BY-4.0", "checked_on": "2026-11-30"},
   "not_available_locally": ["CHINABOOK-FIN.PDF", "LECTURE_NOTES_RUS.PDF", "SageMath", "python-flint", "A2 implementation", "CUDA device"],
   "anashin_primary_full_text": "https://www.researchgate.net/publication/269571423_The_p-adic_ergodic_theory_and_applications",
   "verified_theorems": ["Anashin draft 2014 Theorem 4.15", "Anashin draft 2014 Theorem 4.18", "Mihara 2603.29905v1 Theorem 3.1 (output coefficients in Q_p)"]

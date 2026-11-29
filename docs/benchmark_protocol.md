@@ -8,6 +8,8 @@ PYTHONPATH=src python -m padic_nn.experiments.math_oracles
 PYTHONPATH=src python -m padic_nn.experiments.architecture_compare --config configs/experiment_polynomial.yaml
 PYTHONPATH=src python -m padic_nn.experiments.architecture_compare --config configs/experiment_product.yaml
 PYTHONPATH=src python -m padic_nn.experiments.sequence_pilot
+PYTHONPATH=src python -m padic_nn.experiments.tabular_pilot
+python scripts/probe_runtime.py
 ```
 
 `scripts/run_architecture_sweep.py` выполняет suite перед сравнением. Вся сетка
@@ -63,6 +65,28 @@ int64 tensors. Они различаются стоимостью. Inference thr
 при трёх runs это описательная и очень неопределённая оценка, включающая
 вариацию разбиения и инициализации, а не убедительный significance test.
 Для другого числа seeds интервал не вычисляется с выдуманным коэффициентом.
+Нормальность seed scores не установлена: покрытие 95% здесь номинальное.
+Нулевая выборочная дисперсия трёх scores не доказывает отсутствия неопределённости.
+
+## Stage C: Iris
+
+Исходный `datasets/iris/iris.data` загружен из официального UCI с лицензией
+CC BY 4.0, без исправления исторических записей. Каждый seed задаёт
+стратифицированные row-disjoint splits 90/30/30. Minmax оценивается только
+по train, затем применяется clipping и round-half-up quantization.
+Manifest хранит row indices, границы encoder и SHA файла. Повторяющиеся
+feature vectors исходного набора могут оказаться в разных splits.
+
+Native M0/M1/M2 выдают один вычет, обучаемый native level loss к коду класса.
+Внешний fixed decoder выбирает ближайший class code по **вещественной**
+p-adic distance, с явным tie-break по исходному class index. Это гибридная
+классификационная pipeline, а не p-adic argmax. Крупной float head нет.
+Контроли: real MLP на исходных нормализованных и на тех же квантованных
+признаках, digit MLP, real gated network. Непадический control переставляет
+цифры входных остатков; отдельная абляция переставляет адреса классов.
+Каждый seed/method получает 192 train forwards, real controls также 192
+backwards. Цели native loss и CE различаются; полное compute/objective
+matching не установлено. Test не используется для подбора конфигурации.
 
 ## Артефакты и продолжение
 

@@ -77,8 +77,6 @@ def run(config, output_root="results"):
                 data = task_data(task, ring, seed, config.get("max_samples", 96))
                 manifests.append(data["manifest"])
                 for family in config["families"]:
-                    if family == "polynomial" and data["manifest"]["input_width"] != 1:
-                        continue
                     space = ModelSpace(family, data["manifest"]["input_width"], config["width"], config["depth"])
                     for optimizer_name in config["optimizers"]:
                         trainer = Trainer(space, ring, optimizers[optimizer_name](), seed)

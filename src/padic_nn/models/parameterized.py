@@ -24,8 +24,6 @@ class ModelSpace:
             raise ValueError("all model dimensions must be positive")
         if self.family not in {"affine", "scalar", "gated", "polynomial", "bilinear"}:
             raise ValueError(f"unknown family: {self.family}")
-        if self.family == "polynomial" and self.input_width != 1:
-            raise ValueError("quadratic baseline is univariate")
 
     @property
     def parameter_count(self) -> int:
@@ -33,7 +31,7 @@ class ModelSpace:
         if self.family == "affine":
             return n + 1
         if self.family == "polynomial":
-            return 3
+            return 1 + n + n * (n + 1) // 2
         if self.family == "bilinear":
             return 3 * (n + 1)
         if self.family == "scalar":
@@ -56,10 +54,21 @@ class ModelSpace:
         if self.family == "polynomial":
             coefficients = list(params)
             def evaluate(x, r):
-                if len(x) != 1:
-                    raise ValueError("quadratic baseline expects one input")
-                r.require_element(x[0])
-                return [polynomial_activation(x[0], coefficients, r)]
+                if len(x) != self.input_width:
+                    raise ValueError("quadratic baseline input width mismatch")
+                for value in x:
+                    r.require_element(value)
+                if self.input_width == 1:
+                    return [polynomial_activation(x[0], coefficients, r)]
+                result = coefficients[0]
+                for i in range(self.input_width):
+                    result = r.add(result, r.mul(coefficients[1+i], x[i]))
+                index = 1 + self.input_width
+                for i in range(self.input_width):
+                    for j in range(i, self.input_width):
+                        result = r.add(result, r.mul(coefficients[index], x[i], x[j]))
+                        index += 1
+                return [result]
             return evaluate
         if self.family == "bilinear":
             left, right, linear = (affine(1, self.input_width) for _ in range(3))

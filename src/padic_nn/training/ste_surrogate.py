@@ -58,8 +58,15 @@ class RelaxationSTE(nn.Module):
         if family == "affine":
             relaxed = linear(1, self.space.input_width)(h)
         elif family == "polynomial":
-            c = take(3)
-            relaxed = (c[0]+c[1]*h+c[2]*h*h).remainder(modulus)
+            n = self.space.input_width
+            c = take(self.space.parameter_count)
+            relaxed = c[0] + (h*c[1:1+n]).sum(-1, keepdim=True)
+            index = 1 + n
+            for i in range(n):
+                for j in range(i, n):
+                    relaxed = relaxed + c[index]*h[:, i:i+1]*h[:, j:j+1]
+                    index += 1
+            relaxed = relaxed.remainder(modulus)
         elif family == "bilinear":
             u, v, c = (linear(1, self.space.input_width) for _ in range(3))
             relaxed = (u(h)*v(h)+c(h)).remainder(modulus)

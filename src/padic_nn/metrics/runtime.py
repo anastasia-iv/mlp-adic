@@ -11,7 +11,7 @@ def operation_count(space):
     if space.family == "affine":
         return 2 * n
     if space.family == "polynomial":
-        return 6
+        return 6 if n == 1 else 2*n + 3*n*(n+1)//2
     if space.family == "bilinear":
         return 6 * n + 2
     if space.family == "scalar":

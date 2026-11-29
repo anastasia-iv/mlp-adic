@@ -20,8 +20,6 @@ def main():
     config = json.loads(Path(args.config).read_text())
     maximum_width = 3 if "product" in config["tasks"] else 1
     for family in config["families"]:
-        if family == "polynomial" and maximum_width != 1:
-            continue
         count = ModelSpace(family, maximum_width, config["width"], config["depth"]).parameter_count
         if count > 64:
             raise ValueError(f"{family} has {count} parameters; this digit-search pilot is capped at 64")

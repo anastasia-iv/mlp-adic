@@ -49,7 +49,10 @@
     Polynomial mixer проверен на causality/precision, без заявления о
     Transformer equivalence. Char-level, TinyStories/WikiText и frozen Qwen
     требуют следующих go/no-go стадий; никаких текстовых данных не загружалось.
-16. Stage C (реальные табличные данные), Stage D (язык), character/exp и Q_p
-    пока отложены. Заявляемый результат этого изменения — воспроизводимый
-    Stage A/B + modular recurrence experiment и базовая платформа, а не
+16. Stage C реализован на UCI Iris с train-only encoder и явным fixed decoder.
+    Native level loss и real CE решают разные задачи обучения; это ограничение
+    сравнения, а не основание выводить преимущество. Row-disjoint splits могут
+    содержать дубликаты признаков исходного Iris. Stage D (язык), character/exp
+    и Q_p отложены по go/no-go. Результат — воспроизводимые Stage A/B/C,
+    modular recurrence experiment и базовая платформа, а не
     завершение всей многомесячной исследовательской программы.
