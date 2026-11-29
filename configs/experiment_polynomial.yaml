@@ -1,0 +1,13 @@
+{
+  "stage": "B-pilot",
+  "rings": [[2, 4], [3, 3], [5, 2]],
+  "tasks": ["polynomial", "right_shift"],
+  "seeds": [11, 29, 47],
+  "families": ["affine", "scalar", "gated", "polynomial"],
+  "optimizers": ["coordinate_digit", "random_digit", "beam_digit"],
+  "width": 2,
+  "depth": 1,
+  "budget": 192,
+  "max_samples": 96,
+  "float_controls": ["float_raw", "float_digits", "float_gated"]
+}

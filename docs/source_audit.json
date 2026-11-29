@@ -1,0 +1,15 @@
+{
+  "checked_on": "2026-11-30",
+  "timezone": "Europe/Moscow",
+  "method": "primary text inspection; git ls-remote HEAD for code availability and exact revision",
+  "repositories": {
+    "https://github.com/google-deepmind/padic-ml": "53ffd9e79890e76b82ef2dc3c7230984053f9801",
+    "https://github.com/Paul-Lez/NonArchimedeanMachineLearning.jl": "a164ad609813e00e1e63f3269ed5d58b5c5e954b",
+    "https://github.com/ReFractals/v-PuNNs-HiPaN": "13a636c274e7eb1e723bd01fcaa03c64113f4ca4",
+    "https://github.com/Paul-Lez/Non-Archimedean-Polydisc-Spaces-and-Applications-to-Optimisation": "c1337767be3044f020f3cc1d124820d278d8f83b"
+  },
+  "external_code_executed": false,
+  "not_available_locally": ["CHINABOOK-FIN.PDF", "LECTURE_NOTES_RUS.PDF", "SageMath", "python-flint", "A2 implementation", "CUDA device"],
+  "anashin_primary_full_text": "https://www.researchgate.net/publication/269571423_The_p-adic_ergodic_theory_and_applications",
+  "verified_theorems": ["Anashin draft 2014 Theorem 4.15", "Anashin draft 2014 Theorem 4.18", "Mihara 2603.29905v1 Theorem 3.1 (output coefficients in Q_p)"]
+}

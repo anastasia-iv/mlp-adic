@@ -1,0 +1,14 @@
+name: Mathematical invariants
+on: [push, pull_request]
+jobs:
+  exact-reference:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact arithmetic, proofs and reproducibility tests
+        run: python scripts/run_math_tests.py
+      - name: Exhaustive tiny oracle
+        run: PYTHONPATH=src python -m padic_nn.experiments.math_oracles --output-root /tmp/padic-oracles
