@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | H-D1: выразительность | Полные таблицы AND/NAND, M1 obstruction, M2 circuits, exhaustive tiny fitting | Строгий барьер и конструктивный выход. Качество обучаемой широкой M2 — отдельный вопрос. |
 | H-D2: согласованность | Сокращение входов/весов, высокий уровень с явным lift, p-adic digit noise | Сохранение префикса гарантировано формулами. Выигрыш качества/скорости не следует из гарантии. |
-| H-D3: обобщение | Polynomial и product targets при p=2,3,5; quadratic baseline; right-shift stress; float/digit controls | Описательные результаты маленького синтетического пилота, без вывода о practical advantage. |
+| H-D3: обобщение | Polynomial и product targets при p=2,3,5; quadratic baseline; right-shift stress; float/digit controls; UCI Iris с train-only encoder и абляциями кодировки | Синтетический пилот и отрицательный real-data результат данной постановки; practical advantage не установлен. |
 | H-D4: последовательности | `s_(t+1)=s_t*u_t+1` и многократный rollout, causal polynomial mixer tests | Проверка реального native арифметического ядра. Char-level NLL/bpc и LLM здесь не измеряются. |
 | H-D5: масштабирование | CPU exact backend, консервативные overflow guards; guarded optional torch backend | Только локальная стоимость малых моделей. Нет заявления о скорости GPU или обучении миллионов параметров. |
 

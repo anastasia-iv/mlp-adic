@@ -1,0 +1,22 @@
+{
+  "config.yaml": "56a6e70ba426b076495cfeb249dfb65a34db919ea06ee3e8f078bd4a5f819f6f",
+  "dataset_manifest.json": "7d102813b57c2e6e436da9dab243fa622daa9d8d6fd3c9ec5b9059dee38ec87f",
+  "environment.json": "8ce6ef009051ef4ee09da1ae72ac975839e09c35e8536f593834e98cc4a68b7f",
+  "final_metrics.json": "eaea8c694c7cbd99c3c5c370af892b649aeabdd3a005fd99aa70e2070ae02e0c",
+  "git_commit.txt": "6fa7088655093f5125489c40465364a24f15d8bbc38b7428ba7977f4fc91c04e",
+  "git_state.json": "e2b1a594d90f9fd8e7471facb6090019b0988acd1eafe8b4d642c9ce04b4300f",
+  "metrics.jsonl": "6c8fcb3d34291a840ae95eb40e8cc3bdf6b371dab48338ba7513e540ba093bd1",
+  "models/affine_11.json": "1b0efc7bf3711402fe02d4d8d1a0ffd6c6c0e743abf4934342e15a95de98c9aa",
+  "models/affine_29.json": "4d599a18bb8ecc319a26078fe53d5549746f2ac9edc8e66ac991cb08704c6e6e",
+  "models/affine_47.json": "ff0e2a9de21f9ad5839192dd15e63dab1d0c07d093d364d4fef7673b364024f3",
+  "models/bilinear_11.json": "0c85bc35058d7d5c10dcbe86937294832e6de46548b172bcac74fa4600179a80",
+  "models/bilinear_29.json": "23290702d87f7764af351803096f1fe82f1e9ad2d1f9ce5ac1f2f224091116eb",
+  "models/bilinear_47.json": "47002490f919e51e09471f4fde5217ab0510d6cc66f6b282f473d29d3a4ebc30",
+  "models/gated_11.json": "6f06da6032211a2d5f4a7185c7b815fe8207507670a4afe11c4e1bd86714eb6c",
+  "models/gated_29.json": "3d8e9020e8120187d6b13cf4dc319bb7aaea99bb77fc51eaaf663544971db18c",
+  "models/gated_47.json": "b7888ba132bcc02fd72790380ce88897513a520c719ab268190d1eda5bb98164",
+  "models/scalar_11.json": "3306a8a46a13661cc47b42859a7fa4e0749b818bb114a17819d4dc4e370f4464",
+  "models/scalar_29.json": "9e06ecabffc8ee4716ad2eb2880cd791e8e433d54808d19487b1b46017494adf",
+  "models/scalar_47.json": "57273c53c01cf96d548874a8219142729e2cbfd83d6d2566a057ebe49538e66f",
+  "source_manifest.json": "81795b12923b1b20b226b6603fdb48755dfb0994b6d44537286e0f1fbdbe7f19"
+}

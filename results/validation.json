@@ -1,0 +1,20 @@
+{
+  "tests_run": 33,
+  "failures": 0,
+  "errors": 0,
+  "skipped": [
+    [
+      "test_cuda_if_kernel_supported (test_cpu_gpu_equivalence.TorchParityTests.test_cuda_if_kernel_supported)",
+      "CUDA unavailable; no GPU parity claim"
+    ],
+    [
+      "test_integer_mod_ring_and_fixed_precision (test_sage_optional.SageParityTests.test_integer_mod_ring_and_fixed_precision)",
+      "SageMath unavailable; bigint parity only"
+    ]
+  ],
+  "successful": true,
+  "elapsed_seconds": 1.9042443910002476,
+  "git_commit": "203a82eed9522bf58313c8b6cd136c7fb6681602",
+  "command": "python scripts/run_math_tests.py",
+  "failure_details": []
+}

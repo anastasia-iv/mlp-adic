@@ -1,0 +1,18 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "versions": {
+    "torch": "2.10.0",
+    "numpy": "2.4.3",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.3",
+    "native-padic-networks": null
+  },
+  "backend": "exact_cpu_torch_int64 and real float32 control",
+  "dtype": "per-network int64 / float32",
+  "native_arithmetic_forward": true,
+  "native_mathematical_optimizer": false,
+  "optimizer_kind": "discrete residue search",
+  "timezone": "Europe/Moscow"
+}

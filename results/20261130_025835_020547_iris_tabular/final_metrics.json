@@ -1,0 +1,3196 @@
+{
+  "rows": [
+    {
+      "tag": "affine_identity_codes012_seed11",
+      "family": "affine",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 11,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 5,
+      "training_seconds": 0.09490640299918596,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.3888888888888889,
+        "macro_f1": 0.38033462033462034,
+        "confusion_matrix": [
+          [
+            7,
+            16,
+            7
+          ],
+          [
+            7,
+            16,
+            7
+          ],
+          [
+            6,
+            12,
+            12
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.3,
+        "macro_f1": 0.2540322580645161,
+        "confusion_matrix": [
+          [
+            3,
+            6,
+            1
+          ],
+          [
+            2,
+            6,
+            2
+          ],
+          [
+            1,
+            9,
+            0
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.36666666666666664,
+        "macro_f1": 0.34259259259259256,
+        "confusion_matrix": [
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            7,
+            1
+          ],
+          [
+            4,
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "scalar_identity_codes012_seed11",
+      "family": "scalar",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 11,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 13,
+      "training_seconds": 0.19177206300082617,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.37777777777777777,
+        "macro_f1": 0.30203888098624937,
+        "confusion_matrix": [
+          [
+            16,
+            0,
+            14
+          ],
+          [
+            16,
+            0,
+            14
+          ],
+          [
+            12,
+            0,
+            18
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.23333333333333334,
+        "macro_f1": 0.16411997736276174,
+        "confusion_matrix": [
+          [
+            6,
+            0,
+            4
+          ],
+          [
+            6,
+            0,
+            4
+          ],
+          [
+            9,
+            0,
+            1
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.3,
+        "macro_f1": 0.2371794871794872,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            7
+          ],
+          [
+            7,
+            0,
+            3
+          ],
+          [
+            4,
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_identity_codes012_seed11",
+      "family": "gated",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 11,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.43631269199977396,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.37777777777777777,
+        "macro_f1": 0.30203888098624937,
+        "confusion_matrix": [
+          [
+            16,
+            0,
+            14
+          ],
+          [
+            16,
+            0,
+            14
+          ],
+          [
+            12,
+            0,
+            18
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.23333333333333334,
+        "macro_f1": 0.16411997736276174,
+        "confusion_matrix": [
+          [
+            6,
+            0,
+            4
+          ],
+          [
+            6,
+            0,
+            4
+          ],
+          [
+            9,
+            0,
+            1
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.3,
+        "macro_f1": 0.2371794871794872,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            7
+          ],
+          [
+            7,
+            0,
+            3
+          ],
+          [
+            4,
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_reverse_digits_codes012_seed11",
+      "family": "gated",
+      "input_variant": "reverse_digits",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 11,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.44484262300102273,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": false,
+      "train": {
+        "accuracy": 0.5,
+        "macro_f1": 0.3948648122933281,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            22,
+            0,
+            8
+          ],
+          [
+            15,
+            0,
+            15
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.3593073593073593,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            8
+          ],
+          [
+            6,
+            0,
+            4
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.5333333333333333,
+        "macro_f1": 0.4305555555555555,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            2
+          ],
+          [
+            4,
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "affine_identity_codes201_seed11",
+      "family": "affine",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 11,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 5,
+      "training_seconds": 0.09309811700222781,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.44696969696969696,
+        "confusion_matrix": [
+          [
+            6,
+            8,
+            16
+          ],
+          [
+            5,
+            15,
+            10
+          ],
+          [
+            7,
+            2,
+            21
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.4537037037037037,
+        "confusion_matrix": [
+          [
+            2,
+            2,
+            6
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            2,
+            1,
+            7
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.4283559577677225,
+        "confusion_matrix": [
+          [
+            4,
+            1,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "scalar_identity_codes201_seed11",
+      "family": "scalar",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 11,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 13,
+      "training_seconds": 0.18435261099875788,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.45555555555555555,
+        "macro_f1": 0.36446658364466583,
+        "confusion_matrix": [
+          [
+            0,
+            14,
+            16
+          ],
+          [
+            0,
+            20,
+            10
+          ],
+          [
+            0,
+            9,
+            21
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.5333333333333333,
+        "macro_f1": 0.4252136752136752,
+        "confusion_matrix": [
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            0,
+            3,
+            7
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.36666666666666664,
+        "macro_f1": 0.29273504273504275,
+        "confusion_matrix": [
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_identity_codes201_seed11",
+      "family": "gated",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 11,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.43585848700240604,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.4,
+        "macro_f1": 0.317799471971511,
+        "confusion_matrix": [
+          [
+            14,
+            16,
+            0
+          ],
+          [
+            8,
+            22,
+            0
+          ],
+          [
+            9,
+            21,
+            0
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.36666666666666664,
+        "macro_f1": 0.29666119321291734,
+        "confusion_matrix": [
+          [
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            8,
+            2,
+            0
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.26406926406926406,
+        "confusion_matrix": [
+          [
+            6,
+            4,
+            0
+          ],
+          [
+            6,
+            4,
+            0
+          ],
+          [
+            6,
+            4,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_reverse_digits_codes201_seed11",
+      "family": "gated",
+      "input_variant": "reverse_digits",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 11,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.4310441589987022,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": false,
+      "train": {
+        "accuracy": 0.5777777777777777,
+        "macro_f1": 0.4729794356767097,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            8,
+            22,
+            0
+          ],
+          [
+            0,
+            30,
+            0
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.5555555555555555,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.5666666666666667,
+        "macro_f1": 0.4626945786366076,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            3,
+            7,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_raw_seed11",
+      "family": "float_raw",
+      "seed": 11,
+      "input_variant": "raw",
+      "class_codes": null,
+      "kind": "float_raw",
+      "parameter_count": 35,
+      "target_parameter_count": 35,
+      "width": 4,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.051111960001435364,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9666574048346762,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            28,
+            2
+          ],
+          [
+            0,
+            1,
+            29
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9665831244778613,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_quantized_seed11",
+      "family": "float_quantized",
+      "seed": 11,
+      "input_variant": "quantized",
+      "class_codes": null,
+      "kind": "float_quantized",
+      "parameter_count": 35,
+      "target_parameter_count": 35,
+      "width": 4,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.05009977600275306,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9666574048346762,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            28,
+            2
+          ],
+          [
+            0,
+            1,
+            29
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9665831244778613,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_digits_seed11",
+      "family": "float_digits",
+      "seed": 11,
+      "input_variant": "digits",
+      "class_codes": null,
+      "kind": "float_digits",
+      "parameter_count": 35,
+      "target_parameter_count": 35,
+      "width": 2,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.04955498299750616,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9777777777777777,
+        "macro_f1": 0.9777777777777779,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            1
+          ],
+          [
+            0,
+            1,
+            29
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9665831244778613,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            1,
+            9
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9665831244778613,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_gated_seed11",
+      "family": "float_gated",
+      "seed": 11,
+      "input_variant": "gated",
+      "class_codes": null,
+      "kind": "float_gated",
+      "parameter_count": 39,
+      "target_parameter_count": 35,
+      "width": 2,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.0759310449975601,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9777777777777777,
+        "macro_f1": 0.9777777777777779,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            1
+          ],
+          [
+            0,
+            1,
+            29
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9665831244778613,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "affine_identity_codes012_seed29",
+      "family": "affine",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 29,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 5,
+      "training_seconds": 0.09437895500013838,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.4888888888888889,
+        "macro_f1": 0.49749787618137403,
+        "confusion_matrix": [
+          [
+            21,
+            9,
+            0
+          ],
+          [
+            20,
+            10,
+            0
+          ],
+          [
+            2,
+            15,
+            13
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.5333333333333333,
+        "macro_f1": 0.5476190476190476,
+        "confusion_matrix": [
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            4,
+            6,
+            0
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.4567901234567901,
+        "confusion_matrix": [
+          [
+            8,
+            2,
+            0
+          ],
+          [
+            9,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "scalar_identity_codes012_seed29",
+      "family": "scalar",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 29,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 13,
+      "training_seconds": 0.18922285699954955,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.4111111111111111,
+        "macro_f1": 0.40623749010845783,
+        "confusion_matrix": [
+          [
+            8,
+            12,
+            10
+          ],
+          [
+            7,
+            15,
+            8
+          ],
+          [
+            10,
+            6,
+            14
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.33692982456140347,
+        "confusion_matrix": [
+          [
+            3,
+            5,
+            2
+          ],
+          [
+            2,
+            4,
+            4
+          ],
+          [
+            1,
+            6,
+            3
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.31915796621678977,
+        "confusion_matrix": [
+          [
+            1,
+            5,
+            4
+          ],
+          [
+            4,
+            4,
+            2
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_identity_codes012_seed29",
+      "family": "gated",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 29,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.4463797970020096,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            30
+          ],
+          [
+            0,
+            0,
+            30
+          ],
+          [
+            0,
+            0,
+            30
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_reverse_digits_codes012_seed29",
+      "family": "gated",
+      "input_variant": "reverse_digits",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 29,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.43727865500113694,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": false,
+      "train": {
+        "accuracy": 0.5111111111111111,
+        "macro_f1": 0.5058838383838383,
+        "confusion_matrix": [
+          [
+            11,
+            13,
+            6
+          ],
+          [
+            3,
+            17,
+            10
+          ],
+          [
+            6,
+            6,
+            18
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.42789236906883965,
+        "confusion_matrix": [
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            2,
+            5,
+            3
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.36666666666666664,
+        "macro_f1": 0.3620414673046252,
+        "confusion_matrix": [
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            2,
+            5,
+            3
+          ],
+          [
+            4,
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "affine_identity_codes201_seed29",
+      "family": "affine",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 29,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 5,
+      "training_seconds": 0.09335891500086291,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.37777777777777777,
+        "macro_f1": 0.37113793874357254,
+        "confusion_matrix": [
+          [
+            7,
+            10,
+            13
+          ],
+          [
+            3,
+            13,
+            14
+          ],
+          [
+            9,
+            7,
+            14
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.3413312693498452,
+        "confusion_matrix": [
+          [
+            3,
+            2,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            4,
+            3,
+            3
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.23333333333333334,
+        "macro_f1": 0.1931216931216931,
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            2,
+            2,
+            6
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "scalar_identity_codes201_seed29",
+      "family": "scalar",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 29,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 13,
+      "training_seconds": 0.18454751199897146,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.41937473900003797,
+        "confusion_matrix": [
+          [
+            11,
+            12,
+            7
+          ],
+          [
+            8,
+            8,
+            14
+          ],
+          [
+            7,
+            3,
+            20
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.5666666666666667,
+        "macro_f1": 0.5676691729323308,
+        "confusion_matrix": [
+          [
+            5,
+            3,
+            2
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            4,
+            0,
+            6
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.36666666666666664,
+        "macro_f1": 0.3422046552481335,
+        "confusion_matrix": [
+          [
+            4,
+            2,
+            4
+          ],
+          [
+            7,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_identity_codes201_seed29",
+      "family": "gated",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 29,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.4343257190012082,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.4777777777777778,
+        "macro_f1": 0.4562436190343167,
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            11
+          ],
+          [
+            9,
+            6,
+            15
+          ],
+          [
+            5,
+            7,
+            18
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.4,
+        "macro_f1": 0.3591608391608392,
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            3
+          ],
+          [
+            4,
+            1,
+            5
+          ],
+          [
+            4,
+            2,
+            4
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.28693528693528697,
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            5
+          ],
+          [
+            4,
+            0,
+            6
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_reverse_digits_codes201_seed29",
+      "family": "gated",
+      "input_variant": "reverse_digits",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 29,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.4538498959991557,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": false,
+      "train": {
+        "accuracy": 0.8,
+        "macro_f1": 0.7802197802197802,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            18
+          ],
+          [
+            0,
+            0,
+            30
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.7333333333333333,
+        "macro_f1": 0.6825396825396824,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            8
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.7333333333333333,
+        "macro_f1": 0.6825396825396824,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            8
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_raw_seed29",
+      "family": "float_raw",
+      "seed": 29,
+      "input_variant": "raw",
+      "class_codes": null,
+      "kind": "float_raw",
+      "parameter_count": 35,
+      "target_parameter_count": 35,
+      "width": 4,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.0496454519998224,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9777777777777777,
+        "macro_f1": 0.9777777777777779,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            1
+          ],
+          [
+            0,
+            1,
+            29
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.9326599326599326,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            2
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_quantized_seed29",
+      "family": "float_quantized",
+      "seed": 29,
+      "input_variant": "quantized",
+      "class_codes": null,
+      "kind": "float_quantized",
+      "parameter_count": 35,
+      "target_parameter_count": 35,
+      "width": 4,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.05005041299955337,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9888888888888889,
+        "macro_f1": 0.9888858016115588,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0
+          ],
+          [
+            0,
+            1,
+            29
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.8666666666666667,
+        "macro_f1": 0.8666666666666667,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            2
+          ],
+          [
+            0,
+            2,
+            8
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_digits_seed29",
+      "family": "float_digits",
+      "seed": 29,
+      "input_variant": "digits",
+      "class_codes": null,
+      "kind": "float_digits",
+      "parameter_count": 35,
+      "target_parameter_count": 35,
+      "width": 2,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.050585524000780424,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9888888888888889,
+        "macro_f1": 0.9888858016115588,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0
+          ],
+          [
+            0,
+            1,
+            29
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.8666666666666667,
+        "macro_f1": 0.8666666666666667,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            2
+          ],
+          [
+            0,
+            2,
+            8
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_gated_seed29",
+      "family": "float_gated",
+      "seed": 29,
+      "input_variant": "gated",
+      "class_codes": null,
+      "kind": "float_gated",
+      "parameter_count": 39,
+      "target_parameter_count": 35,
+      "width": 2,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.07734186200104887,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9777777777777777,
+        "macro_f1": 0.9777777777777779,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            1
+          ],
+          [
+            0,
+            1,
+            29
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.9326599326599326,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            2
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "affine_identity_codes012_seed47",
+      "family": "affine",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 47,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 5,
+      "training_seconds": 0.0947057780031173,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.4111111111111111,
+        "macro_f1": 0.418126757516764,
+        "confusion_matrix": [
+          [
+            14,
+            14,
+            2
+          ],
+          [
+            15,
+            12,
+            3
+          ],
+          [
+            8,
+            11,
+            11
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.3468857328506451,
+        "confusion_matrix": [
+          [
+            3,
+            7,
+            0
+          ],
+          [
+            5,
+            4,
+            1
+          ],
+          [
+            1,
+            6,
+            3
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.26666666666666666,
+        "macro_f1": 0.2622222222222222,
+        "confusion_matrix": [
+          [
+            2,
+            5,
+            3
+          ],
+          [
+            6,
+            4,
+            0
+          ],
+          [
+            2,
+            6,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "scalar_identity_codes012_seed47",
+      "family": "scalar",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 47,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 13,
+      "training_seconds": 0.18966541099871392,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.45555555555555555,
+        "macro_f1": 0.36576155367739616,
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            8
+          ],
+          [
+            20,
+            0,
+            10
+          ],
+          [
+            11,
+            0,
+            19
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.37333333333333335,
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            3
+          ],
+          [
+            5,
+            0,
+            5
+          ],
+          [
+            3,
+            0,
+            7
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.3722943722943723,
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            2
+          ],
+          [
+            6,
+            0,
+            4
+          ],
+          [
+            4,
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_identity_codes012_seed47",
+      "family": "gated",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 47,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.4408105719994637,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.4,
+        "macro_f1": 0.30448032159761396,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            20
+          ],
+          [
+            9,
+            0,
+            21
+          ],
+          [
+            4,
+            0,
+            26
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.34313725490196073,
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            6
+          ],
+          [
+            1,
+            0,
+            9
+          ],
+          [
+            1,
+            0,
+            9
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.2649151614668856,
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            6
+          ],
+          [
+            3,
+            0,
+            7
+          ],
+          [
+            4,
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_reverse_digits_codes012_seed47",
+      "family": "gated",
+      "input_variant": "reverse_digits",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 47,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.4393928760000563,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": false,
+      "train": {
+        "accuracy": 0.5666666666666667,
+        "macro_f1": 0.4978354978354978,
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            5
+          ],
+          [
+            8,
+            3,
+            19
+          ],
+          [
+            7,
+            0,
+            23
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.6333333333333333,
+        "macro_f1": 0.5802469135802469,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            4,
+            2,
+            4
+          ],
+          [
+            3,
+            0,
+            7
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5626102292768959,
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            7
+          ],
+          [
+            2,
+            0,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "affine_identity_codes201_seed47",
+      "family": "affine",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 47,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 5,
+      "training_seconds": 0.09329104399876087,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.4,
+        "macro_f1": 0.3830721747388414,
+        "confusion_matrix": [
+          [
+            10,
+            7,
+            13
+          ],
+          [
+            7,
+            7,
+            16
+          ],
+          [
+            7,
+            4,
+            19
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.23333333333333334,
+        "macro_f1": 0.23606811145510834,
+        "confusion_matrix": [
+          [
+            1,
+            1,
+            8
+          ],
+          [
+            4,
+            3,
+            3
+          ],
+          [
+            4,
+            3,
+            3
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.23333333333333334,
+        "macro_f1": 0.21684981684981686,
+        "confusion_matrix": [
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            2,
+            2,
+            6
+          ],
+          [
+            1,
+            5,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "scalar_identity_codes201_seed47",
+      "family": "scalar",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 47,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 13,
+      "training_seconds": 0.18480011600331636,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.4444444444444444,
+        "macro_f1": 0.3571644042232278,
+        "confusion_matrix": [
+          [
+            0,
+            21,
+            9
+          ],
+          [
+            0,
+            22,
+            8
+          ],
+          [
+            0,
+            12,
+            18
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.4,
+        "macro_f1": 0.32051282051282054,
+        "confusion_matrix": [
+          [
+            0,
+            6,
+            4
+          ],
+          [
+            0,
+            6,
+            4
+          ],
+          [
+            0,
+            4,
+            6
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.34263820470717016,
+        "confusion_matrix": [
+          [
+            0,
+            6,
+            4
+          ],
+          [
+            0,
+            8,
+            2
+          ],
+          [
+            0,
+            5,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_identity_codes201_seed47",
+      "family": "gated",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 47,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.43378497699814034,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": true,
+      "train": {
+        "accuracy": 0.45555555555555555,
+        "macro_f1": 0.45408038221105373,
+        "confusion_matrix": [
+          [
+            12,
+            10,
+            8
+          ],
+          [
+            8,
+            16,
+            6
+          ],
+          [
+            8,
+            9,
+            13
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.3,
+        "macro_f1": 0.26342105263157894,
+        "confusion_matrix": [
+          [
+            7,
+            1,
+            2
+          ],
+          [
+            6,
+            1,
+            3
+          ],
+          [
+            2,
+            7,
+            1
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.2,
+        "macro_f1": 0.20105820105820105,
+        "confusion_matrix": [
+          [
+            3,
+            2,
+            5
+          ],
+          [
+            3,
+            2,
+            5
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "gated_reverse_digits_codes201_seed47",
+      "family": "gated",
+      "input_variant": "reverse_digits",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "seed": 47,
+      "full_training_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "parameter_count": 35,
+      "training_seconds": 0.4479018880010699,
+      "optimizer": "coordinate_digit",
+      "loss_type": "native level mismatch to class code",
+      "decoder": "fixed real nearest-p-adic-code readout; original-index tie break",
+      "native_arithmetic_forward": true,
+      "compatible_as_function_of_original_residues": false,
+      "train": {
+        "accuracy": 0.5666666666666667,
+        "macro_f1": 0.5145803698435277,
+        "confusion_matrix": [
+          [
+            18,
+            4,
+            8
+          ],
+          [
+            0,
+            3,
+            27
+          ],
+          [
+            0,
+            0,
+            30
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.5333333333333333,
+        "macro_f1": 0.47890671420083186,
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            9
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.6,
+        "macro_f1": 0.5185185185185185,
+        "confusion_matrix": [
+          [
+            8,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_raw_seed47",
+      "family": "float_raw",
+      "seed": 47,
+      "input_variant": "raw",
+      "class_codes": null,
+      "kind": "float_raw",
+      "parameter_count": 35,
+      "target_parameter_count": 35,
+      "width": 4,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.04978435899829492,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9888888888888889,
+        "macro_f1": 0.9888858016115588,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            1
+          ],
+          [
+            0,
+            0,
+            30
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.8666666666666667,
+        "macro_f1": 0.8666666666666667,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            2
+          ],
+          [
+            0,
+            2,
+            8
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.9326599326599326,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            2,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_quantized_seed47",
+      "family": "float_quantized",
+      "seed": 47,
+      "input_variant": "quantized",
+      "class_codes": null,
+      "kind": "float_quantized",
+      "parameter_count": 35,
+      "target_parameter_count": 35,
+      "width": 4,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.04951895199701539,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9777777777777777,
+        "macro_f1": 0.9777530589543938,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            28,
+            2
+          ],
+          [
+            0,
+            0,
+            30
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9665831244778613,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9665831244778613,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            1,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_digits_seed47",
+      "family": "float_digits",
+      "seed": 47,
+      "input_variant": "digits",
+      "class_codes": null,
+      "kind": "float_digits",
+      "parameter_count": 35,
+      "target_parameter_count": 35,
+      "width": 2,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.05021534700063057,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9888888888888889,
+        "macro_f1": 0.9888858016115588,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            1
+          ],
+          [
+            0,
+            0,
+            30
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.8333333333333334,
+        "macro_f1": 0.8329156223893066,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            2
+          ],
+          [
+            0,
+            3,
+            7
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9665831244778613,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            1,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "float_gated_seed47",
+      "family": "float_gated",
+      "seed": 47,
+      "input_variant": "gated",
+      "class_codes": null,
+      "kind": "float_gated",
+      "parameter_count": 39,
+      "target_parameter_count": 35,
+      "width": 2,
+      "full_training_evaluations": 192,
+      "backward_evaluations": 192,
+      "extra_report_evaluations": 3,
+      "training_seconds": 0.07592916599969612,
+      "native_arithmetic_forward": false,
+      "optimizer": "real_Adam",
+      "loss_type": "real classification cross-entropy",
+      "train": {
+        "accuracy": 0.9888888888888889,
+        "macro_f1": 0.9888858016115588,
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            1
+          ],
+          [
+            0,
+            0,
+            30
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.8666666666666667,
+        "macro_f1": 0.8666666666666667,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            2
+          ],
+          [
+            0,
+            2,
+            8
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.9326599326599326,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            2,
+            8
+          ]
+        ]
+      }
+    }
+  ],
+  "summary": [
+    {
+      "family": "affine",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.36666666666666664,
+      "mean_test_macro_f1": 0.3538683127572016,
+      "ci95_student_t_unclipped": [
+        0.11825289548229134,
+        0.6150804378510419
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "affine",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "mean_test_accuracy": 0.3,
+      "mean_test_macro_f1": 0.2794424892464108,
+      "ci95_student_t_unclipped": [
+        0.013156484672581625,
+        0.5868435153274183
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "float_digits",
+      "input_variant": "digits",
+      "class_codes": [],
+      "mean_test_accuracy": 0.9777777777777777,
+      "mean_test_macro_f1": 0.9777220829852409,
+      "ci95_student_t_unclipped": [
+        0.929970525223208,
+        1.0255850303323475
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "float_gated",
+      "input_variant": "gated",
+      "class_codes": [],
+      "mean_test_accuracy": 0.9666666666666667,
+      "mean_test_macro_f1": 0.9664143523792647,
+      "ci95_student_t_unclipped": [
+        0.883862076271875,
+        1.0494712570614584
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "float_quantized",
+      "input_variant": "quantized",
+      "class_codes": [],
+      "mean_test_accuracy": 0.9777777777777777,
+      "mean_test_macro_f1": 0.9777220829852409,
+      "ci95_student_t_unclipped": [
+        0.929970525223208,
+        1.0255850303323475
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "float_raw",
+      "input_variant": "raw",
+      "class_codes": [],
+      "mean_test_accuracy": 0.9666666666666667,
+      "mean_test_macro_f1": 0.9664143523792647,
+      "ci95_student_t_unclipped": [
+        0.883862076271875,
+        1.0494712570614584
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "gated",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.3222222222222222,
+      "mean_test_macro_f1": 0.2229204384376798,
+      "ci95_student_t_unclipped": [
+        0.2744149696676525,
+        0.3700294747767919
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "gated",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "mean_test_accuracy": 0.28888888888888886,
+      "mean_test_macro_f1": 0.25068758402091734,
+      "ci95_student_t_unclipped": [
+        0.09765987867061002,
+        0.48011789910716773
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "gated",
+      "input_variant": "reverse_digits",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.5,
+      "mean_test_macro_f1": 0.4517357507123589,
+      "ci95_student_t_unclipped": [
+        0.20144380348778534,
+        0.7985561965122147
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "gated",
+      "input_variant": "reverse_digits",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "mean_test_accuracy": 0.6333333333333333,
+      "mean_test_macro_f1": 0.5545842598982695,
+      "ci95_student_t_unclipped": [
+        0.41425297973414665,
+        0.85241368693252
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "scalar",
+      "input_variant": "identity",
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.36666666666666664,
+      "mean_test_macro_f1": 0.30954394189688306,
+      "ci95_student_t_unclipped": [
+        0.14758631306747988,
+        0.5857470202658535
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    {
+      "family": "scalar",
+      "input_variant": "identity",
+      "class_codes": [
+        2,
+        0,
+        1
+      ],
+      "mean_test_accuracy": 0.3888888888888889,
+      "mean_test_macro_f1": 0.3258593008967821,
+      "ci95_student_t_unclipped": [
+        0.2932743837797494,
+        0.4845033939980284
+      ],
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    }
+  ],
+  "LLM_go": false,
+  "scope": "tiny real-data pilot with different objectives and explicit fixed decoder; no advantage claim"
+}

@@ -1,0 +1,5 @@
+{
+  "script": "scripts/make_tabular_figure.py",
+  "script_sha256": "d20d1a44ea8b0e02ee3155474881397c9de14aab46b000a0d22a6c8afb12f47d",
+  "input_sha256": "cb35170f034d79d265d0f024b4d54af3dbf7e0b9236cd438f685818ad49e5075"
+}

@@ -1,0 +1,10 @@
+{
+  "config.yaml": "aa5cf01c901564e0936dcc90c4328c7580e55af3e4e6541c0a2a4142ca80187b",
+  "dataset_manifest.json": "0b46ae79c65ffadcebde68791035f95754b3fac6f83af6ea4ebf09929de64ee9",
+  "environment.json": "8ce6ef009051ef4ee09da1ae72ac975839e09c35e8536f593834e98cc4a68b7f",
+  "final_metrics.json": "317cfca1e0336fc74b25175583adb4c64f3b3b1ed4abe8786178d7f7b91d71af",
+  "git_commit.txt": "6fa7088655093f5125489c40465364a24f15d8bbc38b7428ba7977f4fc91c04e",
+  "git_state.json": "e2b1a594d90f9fd8e7471facb6090019b0988acd1eafe8b4d642c9ce04b4300f",
+  "metrics.jsonl": "4b244fc73fb41be6b2c48f4395c820f1e047ec1d1ba38c641ba377035c5cf8be",
+  "source_manifest.json": "81795b12923b1b20b226b6603fdb48755dfb0994b6d44537286e0f1fbdbe7f19"
+}

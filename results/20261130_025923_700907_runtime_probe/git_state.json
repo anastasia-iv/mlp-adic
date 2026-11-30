@@ -1,0 +1,4 @@
+{
+  "branch": "experiment/native-padic-networks",
+  "status": "M scripts/run_math_tests.py\n M scripts/summarize_results.py\n?? docs/experiment_report.csv\n?? docs/experiment_report.md\n?? results/\n?? scripts/verify_artifacts.py"
+}

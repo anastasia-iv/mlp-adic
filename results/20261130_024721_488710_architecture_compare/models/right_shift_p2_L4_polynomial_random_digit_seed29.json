@@ -1,0 +1,1627 @@
+{
+  "format_version": 1,
+  "space": {
+    "family": "polynomial",
+    "input_width": 1,
+    "width": 2,
+    "depth": 1
+  },
+  "ring": {
+    "p": 2,
+    "precision": 4
+  },
+  "optimizer": "random_digit",
+  "optimizer_options": {},
+  "seed": 29,
+  "weights": null,
+  "rng_state": [
+    3,
+    [
+      2576485887,
+      1474698272,
+      2257544432,
+      4050326611,
+      2662964958,
+      3314563201,
+      2445430640,
+      442069271,
+      1821688036,
+      2000166852,
+      1338211888,
+      2073491237,
+      537297496,
+      2468188211,
+      3615161434,
+      848432617,
+      530884360,
+      3747484114,
+      1561464343,
+      2471675712,
+      746120533,
+      1376611294,
+      3188411922,
+      1815854536,
+      967804334,
+      3803164684,
+      2388683358,
+      3253789615,
+      3476011063,
+      3491745495,
+      1932324763,
+      2476584456,
+      483211069,
+      2977930189,
+      4285064874,
+      1308506406,
+      1148743964,
+      2870687167,
+      1047988013,
+      1729171932,
+      3982659399,
+      67548321,
+      2070835024,
+      3106653045,
+      1238356961,
+      2097450328,
+      4262765694,
+      453075523,
+      179304041,
+      2396648611,
+      2712779176,
+      1547996016,
+      49532629,
+      2699215823,
+      471634086,
+      880611439,
+      3579176390,
+      172882099,
+      1583987430,
+      2845580009,
+      4271015497,
+      3098917214,
+      1980028510,
+      3028677004,
+      1168371154,
+      2832161353,
+      2044417924,
+      3289524573,
+      4272698881,
+      360547269,
+      2547348381,
+      2525806330,
+      4207654138,
+      2868380918,
+      2170643944,
+      589636865,
+      1443415800,
+      3001867861,
+      1202123695,
+      2659316177,
+      3748870049,
+      4083589660,
+      2021001397,
+      1919648419,
+      1840684904,
+      148410858,
+      3408253038,
+      4055295202,
+      713902628,
+      642272887,
+      2937983665,
+      4249993532,
+      2386726872,
+      1136293451,
+      3586783960,
+      3639987197,
+      3615503962,
+      2169198763,
+      228670970,
+      1951089371,
+      1765253983,
+      1453870214,
+      2546807974,
+      2977587092,
+      526436377,
+      3964593976,
+      225839812,
+      1268152951,
+      1494834813,
+      1962210199,
+      972319900,
+      1862940872,
+      2045642614,
+      476236580,
+      1157288412,
+      611082293,
+      2326440265,
+      4010680926,
+      3394498302,
+      4125663228,
+      1847569957,
+      856748574,
+      374891094,
+      3561211919,
+      602648157,
+      291777768,
+      3068597076,
+      2581822658,
+      2335314451,
+      3425438403,
+      2227454851,
+      857931493,
+      2569301881,
+      3744285063,
+      1898145142,
+      861197584,
+      1245187137,
+      2757665318,
+      3023395250,
+      3321548664,
+      471255447,
+      151120502,
+      2947078186,
+      2591789267,
+      3052905218,
+      1203398624,
+      1966469081,
+      313924398,
+      1419692099,
+      1866605338,
+      500667485,
+      1144571342,
+      939827143,
+      4047293813,
+      2317082306,
+      831174812,
+      2817528268,
+      1342072912,
+      5585791,
+      639429474,
+      1598193975,
+      3561728587,
+      3745221516,
+      3235477463,
+      2830613255,
+      1472856000,
+      2576097409,
+      985041682,
+      1312263291,
+      3684856751,
+      97096418,
+      2562147661,
+      703810005,
+      3333256830,
+      3259209913,
+      2737222113,
+      2818947914,
+      135812092,
+      444551908,
+      806300305,
+      1541867263,
+      3766821387,
+      3540829352,
+      182498644,
+      3831055624,
+      3422954367,
+      3875643117,
+      2424192352,
+      14362058,
+      2315061628,
+      881339495,
+      2547061469,
+      2516841605,
+      633660441,
+      2749831460,
+      4054808887,
+      522490587,
+      2316378146,
+      2133702415,
+      1671399369,
+      3074235543,
+      1791376209,
+      2366912140,
+      580003461,
+      1053571923,
+      2543200279,
+      2554715824,
+      4078882197,
+      3939450168,
+      1223925207,
+      3635850380,
+      1365802581,
+      3878875265,
+      3486008264,
+      1860391846,
+      510187728,
+      322037690,
+      3373084096,
+      1367489084,
+      1938717150,
+      2753986497,
+      3789467409,
+      1028100131,
+      2134536903,
+      1053909641,
+      2323035826,
+      1100856561,
+      4214330975,
+      1885581431,
+      1133028038,
+      1067206456,
+      475733827,
+      2386831290,
+      1362381800,
+      3659852734,
+      873899103,
+      3484089625,
+      2160022413,
+      2033093820,
+      3698431006,
+      4217343759,
+      1792767122,
+      3873669302,
+      1921465951,
+      4097527467,
+      2196226931,
+      2575283247,
+      1964007944,
+      64784782,
+      3999631087,
+      3927555425,
+      871747085,
+      1423993276,
+      2434533573,
+      1661658818,
+      960402932,
+      919710950,
+      702222610,
+      481838409,
+      3417891769,
+      3334889233,
+      1690708106,
+      3599142308,
+      1557120351,
+      2924815054,
+      893417184,
+      535397323,
+      3064465535,
+      3457285170,
+      1861915774,
+      1285992815,
+      3934137300,
+      884417702,
+      2100686264,
+      3476888744,
+      4144448190,
+      2856693064,
+      2396616159,
+      4085223318,
+      558038399,
+      1821701019,
+      876205264,
+      3404189800,
+      3062187840,
+      1267134569,
+      3154487215,
+      2989768767,
+      38753956,
+      705500650,
+      2079530315,
+      1728472405,
+      2890582537,
+      3709299596,
+      3310654602,
+      3518531603,
+      60460459,
+      4280823141,
+      533282734,
+      464742249,
+      4125869071,
+      3322881839,
+      3050803553,
+      3255864447,
+      674447767,
+      1261402746,
+      55545449,
+      3154632404,
+      3310822729,
+      1507614472,
+      2710954219,
+      2606610587,
+      296190984,
+      3642433364,
+      911116502,
+      138419307,
+      3297960261,
+      2974875919,
+      1067543128,
+      2698573380,
+      3631286019,
+      2606882581,
+      1202495175,
+      357980308,
+      2722971120,
+      922772080,
+      333655209,
+      3435578774,
+      3917661197,
+      2959732208,
+      394029467,
+      3624825446,
+      3421200665,
+      3758222373,
+      3982818439,
+      1603486939,
+      2700467653,
+      2996323122,
+      2825366455,
+      1284632653,
+      2192492126,
+      1953677347,
+      621247054,
+      244627843,
+      3421472429,
+      2422817767,
+      2884404801,
+      3911257868,
+      2152757463,
+      1172163936,
+      1676186132,
+      2720747293,
+      1670075706,
+      901131836,
+      3481492233,
+      1774799800,
+      1969225486,
+      3299841230,
+      3448258693,
+      1636582116,
+      594677525,
+      510256008,
+      1447615859,
+      1457368398,
+      2341749128,
+      3075571744,
+      2280924696,
+      2000599643,
+      1194663754,
+      1696634670,
+      3186899569,
+      2229629845,
+      2878409938,
+      3696303908,
+      3505222229,
+      1227313438,
+      1208956613,
+      1671731952,
+      1050290089,
+      3197626262,
+      1706561873,
+      307934427,
+      1819367551,
+      3434522042,
+      2394373846,
+      3090469938,
+      3209755598,
+      2833040365,
+      533798280,
+      622175265,
+      1276311211,
+      887768817,
+      3569057723,
+      3766206426,
+      1201612780,
+      69991550,
+      4158191844,
+      3061419895,
+      859386849,
+      2622193731,
+      226369132,
+      4211708262,
+      298783775,
+      998164775,
+      705022067,
+      3830208004,
+      2267168945,
+      4100091925,
+      1695512693,
+      1102862613,
+      1186771905,
+      1559091276,
+      1158696404,
+      1494258544,
+      1311822813,
+      1840711989,
+      1358403272,
+      2151554224,
+      2578058481,
+      1622181522,
+      3571180160,
+      402993991,
+      4033969985,
+      3309219995,
+      1418187965,
+      1401204808,
+      3141344261,
+      3524749252,
+      1733950815,
+      4174571225,
+      2114112513,
+      2519900216,
+      4140817740,
+      3765734441,
+      1457789892,
+      838735504,
+      2676071108,
+      274681762,
+      105911471,
+      1501437679,
+      2220182794,
+      2944607693,
+      4013502447,
+      605172428,
+      2943299677,
+      4233841346,
+      1229239765,
+      850545642,
+      3322734457,
+      2135591301,
+      1083741360,
+      3805017669,
+      3472735198,
+      3278815261,
+      1615297509,
+      3685173837,
+      1083566188,
+      2809516157,
+      2894262561,
+      1879426054,
+      2621272933,
+      1655541425,
+      59923588,
+      3015358792,
+      3389423898,
+      789969063,
+      3777969344,
+      1216734586,
+      2536188122,
+      880848238,
+      1024101349,
+      866703414,
+      3292816339,
+      143616639,
+      1512138879,
+      4183287642,
+      2777992430,
+      1779678230,
+      1542541495,
+      4099791711,
+      3116131512,
+      3712104457,
+      3017033234,
+      1450151306,
+      1292806561,
+      95400481,
+      851891415,
+      3804682117,
+      3468191142,
+      3826069367,
+      3475394006,
+      2963619312,
+      2458015712,
+      1189095220,
+      1599675199,
+      3296981837,
+      2933552609,
+      151591562,
+      832118735,
+      2639601054,
+      2150942912,
+      3180593002,
+      2777092633,
+      3547806982,
+      144766811,
+      437409740,
+      676066298,
+      1459529386,
+      666315082,
+      499697463,
+      402893469,
+      1212851355,
+      3834855840,
+      3108350020,
+      4204981059,
+      4168345481,
+      1764906742,
+      3557389604,
+      661451885,
+      2342718298,
+      2630799035,
+      1617235776,
+      4244029177,
+      3152505713,
+      3026149483,
+      2840437109,
+      3279493023,
+      1410999182,
+      4236187939,
+      3466953916,
+      2246319291,
+      3029893509,
+      409964264,
+      173130599,
+      4030546907,
+      1292818406,
+      1330033297,
+      883452557,
+      2320040705,
+      3723749561,
+      433249225,
+      3836588519,
+      3828879713,
+      2136364000,
+      3103837603,
+      96796378,
+      1125350182,
+      3140996757,
+      442709861,
+      1775119804,
+      2256925445,
+      1591435504,
+      2861582161,
+      1806902603,
+      193271526,
+      2836382464,
+      3263636892,
+      484140902,
+      4272057863,
+      3910446575,
+      1461486438,
+      4182474022,
+      3010278618,
+      3784581324,
+      3702705098,
+      1387336360,
+      3388371336,
+      3220677917,
+      212961901,
+      1189546834,
+      1838240,
+      2802554074,
+      932084119,
+      222789677,
+      1286483468,
+      33587937,
+      3765924075,
+      353173245,
+      1228594026,
+      1259538635,
+      627833522,
+      256545716,
+      2523076977,
+      3475420326,
+      3650069112,
+      2830341537,
+      3658795449,
+      1185302106,
+      4179609972,
+      3067067464,
+      3007487414,
+      3762840377,
+      3548318078,
+      588680016,
+      675425832,
+      3667277821,
+      3362410628,
+      2153498379,
+      178889146,
+      2439253132,
+      1697769339,
+      1722436553,
+      20288936,
+      3114851656,
+      2227767748,
+      3860871251,
+      3276067453,
+      2753024980,
+      3296916578,
+      2572676114,
+      1174290183,
+      2608595164,
+      253526832,
+      945678587,
+      441707115,
+      878283335,
+      3945531117,
+      3270811880,
+      3899021469,
+      694583229,
+      3953276024,
+      609125165,
+      3938082466,
+      2323232004,
+      599275863,
+      420
+    ],
+    null
+  ],
+  "state": {
+    "parameters": [
+      6,
+      11,
+      13
+    ],
+    "best_parameters": [
+      6,
+      11,
+      9
+    ],
+    "best_loss": 0.59375,
+    "full_evaluations": 192,
+    "history": [
+      {
+        "full_evaluations": 1,
+        "candidate_loss": 0.6875,
+        "best_loss": 0.6875
+      },
+      {
+        "full_evaluations": 2,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 3,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 4,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 5,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 6,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 7,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 8,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 9,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 10,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 11,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 12,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 13,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 14,
+        "candidate_loss": 0.6875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 15,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 16,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 17,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 18,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 19,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 20,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 21,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 22,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 23,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 24,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 25,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 26,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 27,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 28,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 29,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 30,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 31,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 32,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 33,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 34,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 35,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 36,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 37,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 38,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 39,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 40,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 41,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 42,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 43,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 44,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 45,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 46,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 47,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 48,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 49,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 50,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 51,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 52,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 53,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 54,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 55,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 56,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 57,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 58,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 59,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 60,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 61,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 62,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 63,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 64,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 65,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 66,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 67,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 68,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 69,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 70,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 71,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 72,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 73,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 74,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 75,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 76,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 77,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 78,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 79,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 80,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 81,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 82,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 83,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 84,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 85,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 86,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 87,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 88,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 89,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 90,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 91,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 92,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 93,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 94,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 95,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 96,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 97,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 98,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 99,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 100,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 101,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 102,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 103,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 104,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 105,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 106,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 107,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 108,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 109,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 110,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 111,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 112,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 113,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 114,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 115,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 116,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 117,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 118,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 119,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 120,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 121,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 122,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 123,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 124,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 125,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 126,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 127,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 128,
+        "candidate_loss": 0.6875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 129,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 130,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 131,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 132,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 133,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 134,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 135,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 136,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 137,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 138,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 139,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 140,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 141,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 142,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 143,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 144,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 145,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 146,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 147,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 148,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 149,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 150,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 151,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 152,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 153,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 154,
+        "candidate_loss": 0.6875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 155,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 156,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 157,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 158,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 159,
+        "candidate_loss": 0.6875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 160,
+        "candidate_loss": 0.90625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 161,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 162,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 163,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 164,
+        "candidate_loss": 0.875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 165,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 166,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 167,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 168,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 169,
+        "candidate_loss": 0.6875,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 170,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 171,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 172,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 173,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 174,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 175,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 176,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 177,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 178,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 179,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 180,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 181,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 182,
+        "candidate_loss": 0.59375,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 183,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 184,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 185,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 186,
+        "candidate_loss": 0.65625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 187,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 188,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 189,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 190,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 191,
+        "candidate_loss": 0.625,
+        "best_loss": 0.59375
+      },
+      {
+        "full_evaluations": 192,
+        "candidate_loss": 0.84375,
+        "best_loss": 0.59375
+      }
+    ],
+    "optimizer_state": {}
+  },
+  "elapsed_seconds": 0.010795237998536322,
+  "dataset_sha256": "1a09497821b9284fe49bff772a5641a47c19d8804dcd2063596e4aeb1525a837"
+}

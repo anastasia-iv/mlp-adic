@@ -1,0 +1,7 @@
+{
+  "script": "scripts/make_figures.py",
+  "script_sha256": "0a91b9c06383d692c73ca0647daf67d8d97e72270bdcbdb62ef75d70a5f8299a",
+  "input": "final_metrics.json",
+  "input_sha256": "d2cc08dd974a835987ca5f9e89ab9966c6c78edfffd891f672481d023699b9e3",
+  "interpretation": "postprocessing of this run; script may be newer than training commit"
+}

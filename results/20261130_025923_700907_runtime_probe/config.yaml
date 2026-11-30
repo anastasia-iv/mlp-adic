@@ -1,0 +1,18 @@
+{
+  "p": 2,
+  "L": 4,
+  "space": {
+    "family": "gated",
+    "input_width": 2,
+    "width": 2,
+    "depth": 1
+  },
+  "seed": 11,
+  "batch_size": 64,
+  "repeats": 100,
+  "replications": 3,
+  "warmup": 10,
+  "device": "cpu",
+  "torch_threads": 1,
+  "integer_validation_included": true
+}

@@ -18,6 +18,7 @@ def main():
     parser.add_argument("--sequence", type=Path, required=True)
     parser.add_argument("--runtime", type=Path)
     parser.add_argument("--tabular", type=Path)
+    parser.add_argument("--validation", type=Path)
     parser.add_argument("--output", type=Path, default=Path("docs/experiment_report.md"))
     args = parser.parse_args()
     paths = args.architecture + [args.oracle, args.sequence] + ([args.runtime] if args.runtime else []) + ([args.tabular] if args.tabular else [])
@@ -27,6 +28,9 @@ def main():
     for path in paths:
         commit = (path / "git_commit.txt").read_text().strip()
         lines.append(f"- [{path.name}](../{path.as_posix()}/final_metrics.json), исходный commit `{commit}`; дополнительные hashes в source manifest.")
+    if args.validation:
+        validation = json.loads(args.validation.read_text())
+        lines += ["", f"Математический suite: {validation['tests_run']} tests, failures={validation['failures']}, errors={validation['errors']}, skipped={len(validation['skipped'])}. Результат: `{validation['successful']}`."]
     oracle = load(args.oracle)
     lines += ["", "## Строгая representability-проверка", "",
               f"M1 содержит только {oracle['affine_table_count']} из {oracle['all_boolean_table_count']} Boolean truth tables на двух входах; M3 покрывает {oracle['M3_truth_table_coverage']}.",
@@ -80,6 +84,9 @@ def main():
                   "| --- | --- | --- | ---: | ---: |"]
         for row in tabular["summary"]:
             lines.append(f"| {row['family']} | {row['input_variant']} | {row['class_codes'] or 'n/a'} | {row['mean_test_accuracy']:.3f} | {row['mean_test_macro_f1']:.3f} |")
+        native_identity = [row["mean_test_accuracy"] for row in tabular["summary"] if row["family"] == "gated" and row["input_variant"] == "identity"]
+        real_scores = [row["mean_test_accuracy"] for row in tabular["summary"] if row["family"].startswith("float_")]
+        lines += ["", f"При исходной кодировке M2 даёт {min(native_identity):.3f}–{max(native_identity):.3f} accuracy, real controls — {min(real_scores):.3f}–{max(real_scores):.3f}. Это отрицательный результат для данной фиксированной постановки, с учётом различий loss и optimizer."]
         lines += ["", "Перестановка class codes и reverse-digits control проверяют зависимость результата от искусственной адресации. Reverse digits — несовместимое преобразование исходных остатков; этот control не называется совместимой native сетью как функция исходных остатков."]
     lines += ["", "## Интерпретация и go/no-go", "",
               "Архитектурный барьер M1 и выход через bilinear gates подтверждены конструкцией и exhaustive fitting.",
@@ -90,7 +97,7 @@ def main():
     args.output.write_text("\n".join(lines))
     csv_path = args.output.with_suffix(".csv")
     with csv_path.open("w", newline="") as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(["task", "p", "L", "family", "optimizer", "seeds", "mean_test_exact_accuracy", "ci95_low", "ci95_high", "mean_training_seconds"])
         for row in all_summaries:
             ci = row["ci95_student_t_unclipped"] or [None, None]

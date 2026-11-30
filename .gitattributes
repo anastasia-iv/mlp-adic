@@ -1,2 +1,5 @@
 # Keep the upstream UCI file byte-for-byte, including its terminal blank record.
 datasets/iris/iris.data whitespace=-blank-at-eof
+# Preserve generator output exactly so recorded checksums remain valid.
+results/*/figures/*.svg -whitespace
+results/*/profiler_cpu.txt -whitespace
