@@ -5,6 +5,8 @@ pilot `cbd97cd`. **No GPU experiments have been run for Stage II.** See the
 [cluster instructions and mathematical audit](docs/stage2_cluster.md) for
 G0–G5 configurations, CPU checks and the `CUDA_VISIBLE_DEVICES=1` launcher.
 GPU training requires a passing device/software-specific G0 certificate.
+Copy/paste commands for cloning, setup, every experiment and result collection:
+[remote runbook](docs/stage2_cluster.md#remote-runbook).
 
 This branch contains an exact, finite-precision research implementation of
 neural-network building blocks over

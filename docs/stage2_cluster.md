@@ -271,3 +271,302 @@ integral compatible M1 над Z/p^L Z. Наш M1 mod2 obstruction не прот�
 вернул browser challenge; API также недоступен. Содержимое не верифицировано,
 ни одно утверждение или алгоритм не основаны на этой ссылке. Внешние численные
 результаты/теоремы не подменяют проверок нашего кода.
+
+## Remote runbook
+
+Это последовательность **отдельных** команд для человека или кодогенератора,
+не скрипт для автоматического запуска всех этапов. GPU-команды ниже выполняются
+только на удалённой машине после разрешения запуска. Все пути относительны
+корню репозитория. Переменные `G0_RUN`, `G1_RUN` и т.д. живут в текущей shell;
+после переподключения восстановите их из фактических каталогов результатов.
+
+### 0. На исходном компьютере: опубликовать ветки
+
+Коммиты уже локальные, но одного commit недостаточно для удалённого clone.
+Следующие push-команды приведены для пользователя; агент их не выполнял:
+
+```bash
+git push -u origin experiment/native-padic-stage2
+# Необязательно: отдельная историческая ветка пилота.
+git push -u origin experiment/native-padic-networks
+```
+
+Для всех экспериментов достаточно первой ветки: она содержит и пилот, и этап II.
+Не сливать её в `main` только ради запуска. Если первая команда не выполнена,
+`git clone --branch ...` не найдёт ветку на сервере.
+
+### 1. На удалённом компьютере: clone и окружение
+
+```bash
+git clone --branch experiment/native-padic-stage2 https://github.com/anastasia-iv/mlp-adic.git
+cd mlp-adic
+git status --short --branch
+git log -3 --oneline
+
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+
+# Пример CUDA-сборки, близкой к локально проверенной среде.
+# Использовать только если она совместима с драйвером кластера.
+python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu128
+python -m pip install -e '.[stage2,plots,test]'
+python -m pip install nvidia-ml-py
+python -m pip check
+```
+
+Для закрытого репозитория нужна GitHub-аутентификация; при настроенном SSH
+замените HTTPS URL на `git@github.com:anastasia-iv/mlp-adic.git`.
+Если Python 3.12 отсутствует, используйте доступный совместимый интерпретатор
+Python 3.10+ и CUDA PyTorch. Не переустанавливать рабочую кластерную среду вслепую.
+`torchvision`/`torchaudio` этому проекту не нужны; совместимый Triton устанавливается
+как зависимость CUDA PyTorch, не следует отдельно обновлять его до случайной версии.
+Команда cu128 сверена с [официальной таблицей PyTorch](https://pytorch.org/get-started/previous-versions/).
+Для Triton/PTX одной общей нижней границы CUDA driver недостаточно: возможна
+неподдерживаемая версия PTX. См. [ограничения совместимости NVIDIA](https://docs.nvidia.com/deploy/cuda-compatibility/minor-version-compatibility.html).
+При такой ошибке выбирать поддержанную среду/драйвер, не заменять integer forward на float.
+
+### 2. Предварительные проверки
+
+```bash
+export OMP_NUM_THREADS=1
+export PYTHONHASHSEED=0
+
+# Эти команды GPU не используют.
+CUDA_VISIBLE_DEVICES="" python scripts/run_math_tests.py --json-output /tmp/mlp-adic-tests.json
+CUDA_VISIBLE_DEVICES="" python scripts/run_stage2.py \
+  --config configs/stage2/cpu_smoke.yaml --device cpu --cpu-smoke \
+  --output results/remote/cpu_smoke
+CUDA_VISIBLE_DEVICES="" python scripts/run_stage2.py \
+  --config configs/stage2/cpu_g0.yaml --device cpu --cpu-smoke \
+  --output results/remote/cpu_g0
+
+# Проверка конфигурации без тренировки и без инициализации GPU.
+python scripts/run_stage2.py --config configs/stage2/g1_small.yaml --dry-run
+```
+
+Только на compute node с выделенным ресурсом проверить GPU и выбрать карту:
+
+```bash
+nvidia-smi --query-gpu=index,name,uuid,driver_version --format=csv
+export CUDA_VISIBLE_DEVICES=1
+python -c 'import torch,triton; print("torch",torch.__version__,"CUDA build",torch.version.cuda,"Triton",triton.__version__); assert torch.cuda.is_available(); print("logical cuda:0:",torch.cuda.get_device_name(0))'
+```
+
+На login node GPU-задачи не запускать. Если SLURM уже установил
+`CUDA_VISIBLE_DEVICES`, сохранить его вместо ручного `=1`. При ручном выборе
+физической GPU 1 все дальнейшие программы используют логическое `cuda:0`.
+
+### 3. G0: GPU correctness, затем небольшой benchmark
+
+```bash
+G0_RUN=$(bash scripts/cluster_stage2.sh configs/stage2/g0.yaml --output results/remote/g0)
+printf '%s\n' "$G0_RUN"
+export G0_CERT="$G0_RUN/certificate.json"
+test -f "$G0_CERT"
+```
+
+У runner единственная строка stdout при успехе — путь run, поэтому command
+substitution сохраняет его в переменную. При ошибке не продолжать: отсутствие
+сертификата не обходить. Первый G0 проверяет safe и Triton backend, но **не**
+производительность. CPU certificate из шага 2 сюда не подходит.
+
+Небольшой benchmark — отдельный запуск после успешной correctness-проверки:
+
+```bash
+G0_BENCH_RUN=$(bash scripts/cluster_stage2.sh configs/stage2/g0.yaml \
+  --benchmark --output results/remote/g0_benchmark)
+printf '%s\n' "$G0_BENCH_RUN"
+```
+
+Большая A100-сетка — только при отдельном решении о бюджете, не первый запуск:
+
+```bash
+bash scripts/cluster_stage2.sh configs/stage2/g0_a100_grid.yaml \
+  --benchmark --output results/remote/g0_a100_grid
+```
+
+Если G0 не прошёл, G1–G5 запрещены. Если изменились исходники Python, пакеты,
+driver или GPU, снова выполнить G0; не использовать сертификат с другой машины.
+
+### 4. G1: teacher–student
+
+```bash
+G1_RUN=$(bash scripts/cluster_stage2.sh configs/stage2/g1_small.yaml \
+  --certificate "$G0_CERT" --output results/remote/g1)
+printf '%s\n' "$G1_RUN"
+python scripts/report_stage2.py "$G1_RUN" \
+  --output results/remote/reports/g1.json --plots
+```
+
+В конфиге пять seeds, четыре teacher cases, random/near-teacher initialization,
+архитектурные и вещественные контроли. Это не один forward и не мгновенная smoke
+проверка. Для самого первого probe допустима **заранее** сохранённая копия YAML
+с одной case и меньшим бюджетом; её нельзя выдавать за confirmatory результат.
+Не удалять трудные seeds/teachers после просмотра результата.
+В штатном G1 только optimizer `population`, поэтому report сохранит raw runs и
+графики, но не даст сравнения с отсутствующим `coordinate_digit`.
+После запуска оценить learnability gate, а не автоматически масштабировать сеть.
+
+### 5. G2: оптимизаторы при равном числе forward
+
+```bash
+G2F_RUN=$(bash scripts/cluster_stage2.sh configs/stage2/g2_equal_forwards.yaml \
+  --certificate "$G0_CERT" --output results/remote/g2_forwards)
+printf '%s\n' "$G2F_RUN"
+python scripts/report_stage2.py "$G2F_RUN" \
+  --output results/remote/reports/g2_forwards.json --plots
+```
+
+Сравниваются coordinate, block, population, Jacobian с его условиями применимости
+и exact-forward STE. Teacher/data/init/loss общие. Подробные rank/solvability,
+forward counts и surrogate cost остаются в raw JSON.
+
+### 6. G2: отдельное сравнение при равном wall-clock
+
+```bash
+G2W_RUN=$(bash scripts/cluster_stage2.sh configs/stage2/g2_equal_wall.yaml \
+  --certificate "$G0_CERT" --output results/remote/g2_wall)
+printf '%s\n' "$G2W_RUN"
+python scripts/report_stage2.py "$G2W_RUN" \
+  --output results/remote/reports/g2_wall.json --plots
+```
+
+Лимит 300 секунд задан **на одну оптимизацию**, не на весь эксперимент.
+Несколько методов × пять seeds займут существенно больше времени. Проверять
+`stop_reason`: достижение safety ceiling по forward не равно исчерпанию wall budget.
+Не объединять эти результаты с G2 equal-forwards как независимые повторы.
+
+### 7. G3: перенос точности
+
+```bash
+G3_RUN=$(bash scripts/cluster_stage2.sh configs/stage2/g3_transfer.yaml \
+  --certificate "$G0_CERT" --output results/remote/g3)
+printf '%s\n' "$G3_RUN"
+python scripts/report_stage2.py "$G3_RUN" \
+  --output results/remote/reports/g3.json --plots
+```
+
+Сравниваются scratch, freeze_zero, freeze_random, reopt_random, independent при
+одинаковом суммарном forward budget. В отчёте reference — scratch.
+`cost_to_final_validation_threshold: null` означает «порог не достигнут», не
+нулевую стоимость; сохранённый prefix сам по себе не подтверждает преимущество.
+
+### 8. G4: модульные последовательности
+
+```bash
+G4_RUN=$(bash scripts/cluster_stage2.sh configs/stage2/g4_sequence.yaml \
+  --certificate "$G0_CERT" --output results/remote/g4)
+printf '%s\n' "$G4_RUN"
+```
+
+Тут длины 16/64/256, bilinear/nonlinear transitions, M0–M3 и real GRU/MLP/low-bit
+controls, а также точный algebraic baseline. Проверять one-step, rollout,
+first-error-time и collision policy. Для G4 не вызывать `report_stage2.py`:
+готовый агрегатор пока не поддерживает его schema. Результаты — `results.json`,
+`raw/` и `data/` внутри `$G4_RUN`.
+
+### 9. G5: Iris, только после G1–G4
+
+Нужны завершённые GPU runs и прохождение формального G1 gate: минимум две
+разные p=2,L=4 teacher/student cases с >=90% test exact на каждом из >=5 random-init
+seeds. Не ослаблять порог по результатам test и не подменять evidence CPU smoke.
+Следующая команда создаёт evidence JSON из **реальных** путей предыдущих запусков:
+
+```bash
+python -c 'import json,sys; from pathlib import Path; Path(sys.argv[1]).write_text(json.dumps({"G1":[sys.argv[2]],"G2":[sys.argv[3]],"G3":[sys.argv[4]],"G4":[sys.argv[5]]},indent=2)+"\n")' \
+  results/remote/gate_evidence.json "$G1_RUN" "$G2F_RUN" "$G3_RUN" "$G4_RUN"
+
+G5_RUN=$(bash scripts/cluster_stage2.sh configs/stage2/g5_iris.yaml \
+  --certificate "$G0_CERT" --gate-evidence results/remote/gate_evidence.json \
+  --output results/remote/g5)
+printf '%s\n' "$G5_RUN"
+```
+
+G5 содержит p=2/3/5 и все шесть class-code permutations для каждой feature encoding.
+Решение о codebook только по validation; test не использовать для настройки.
+Тут тоже нет готового `report_stage2.py` агрегатора: читать `results.json`.
+Qwen/LLM-команды отсутствуют намеренно: этот эксперимент не реализован и не разрешён.
+
+### 10. Исторический пилот: команды каждого эксперимента
+
+Эти программы остаются **CPU-программами**, даже на GPU-сервере. У них нет
+`--device cuda`/`--certificate`: не добавлять несуществующие аргументы и не называть
+их CUDA-экспериментами. Запускать можно из общей ветки stage2. Для буквального
+воспроизведения исходного кода использовать отдельный clone ветки
+`experiment/native-padic-networks`, не менять checkout во время активных jobs.
+
+```bash
+# P0: truth tables, AND/NAND/XOR, exhaustive tiny fitting.
+CUDA_VISIBLE_DEVICES="" python -m padic_nn.experiments.math_oracles \
+  --output-root results/remote/pilot_oracles
+
+# P1: polynomial + несовместимый right-shift; M0/M1/M2/polynomial и real controls.
+CUDA_VISIBLE_DEVICES="" python scripts/run_architecture_sweep.py \
+  --config configs/experiment_polynomial.yaml --output-root results/remote/pilot_polynomial
+
+# P2: произведение двух входов, включая bilinear baseline.
+CUDA_VISIBLE_DEVICES="" python scripts/run_architecture_sweep.py \
+  --config configs/experiment_product.yaml --output-root results/remote/pilot_product
+
+# P3: первоначальная modular recurrence, 12 шагов.
+CUDA_VISIBLE_DEVICES="" python -m padic_nn.experiments.sequence_pilot \
+  --config configs/experiment_sequence.yaml --output-root results/remote/pilot_sequence
+
+# P4: первоначальный Iris pilot с фиксированными codebook ablations.
+CUDA_VISIBLE_DEVICES="" python -m padic_nn.experiments.tabular_pilot \
+  --config configs/experiment_tabular.yaml --output-root results/remote/pilot_iris
+
+# P5: CPU int64/float32 inference cost, НЕ A100 benchmark.
+CUDA_VISIBLE_DEVICES="" python scripts/probe_runtime.py \
+  --repeats 100 --output-root results/remote/pilot_runtime
+```
+
+Каждая команда печатает фактический run directory; сохраните их в переменные
+`P0_RUN`..`P5_RUN`, затем можно проверить/построить отчёт. Ниже заменить значения
+переменных на напечатанные пути, не на родительский `--output-root`:
+
+```bash
+mkdir -p results/remote/reports
+python scripts/verify_artifacts.py "$P0_RUN" "$P1_RUN" "$P2_RUN" "$P3_RUN" "$P4_RUN" "$P5_RUN"
+python scripts/make_figures.py "$P1_RUN"
+python scripts/make_figures.py "$P2_RUN"
+python scripts/make_tabular_figure.py "$P4_RUN"
+python scripts/summarize_results.py \
+  --architecture "$P1_RUN" "$P2_RUN" --oracle "$P0_RUN" --sequence "$P3_RUN" \
+  --runtime "$P5_RUN" --tabular "$P4_RUN" --validation /tmp/mlp-adic-tests.json \
+  --output results/remote/reports/pilot.md
+```
+
+Пилотный report template исторический: его
+строка о недоступности CUDA относится к исходному локальному запуску, а не
+автоматически диагностирует новую машину. Использовать фактический environment
+каждого run. Не перезаписывать сохранённые baseline results и `docs/experiment_report.md`.
+
+### 11. Проверка и сохранение новых результатов
+
+`verify_artifacts.py` предназначен для пилотного artifact format; не применять
+его к G0–G5. Для любого одного завершённого Phase II run:
+
+```bash
+python - "$G1_RUN" <<'PY'
+import hashlib, json, sys
+from pathlib import Path
+run = Path(sys.argv[1])
+assert json.loads((run / "manifest.json").read_text())["status"] == "completed"
+checksums = json.loads((run / "checksums.json").read_text())
+actual = {str(p.relative_to(run)) for p in run.rglob("*") if p.is_file() and p.name != "checksums.json"}
+assert set(checksums) == actual, "artifact file list differs"
+for name, expected in checksums.items():
+    assert hashlib.sha256((run / name).read_bytes()).hexdigest() == expected, name
+print("verified", run)
+PY
+```
+
+По аналогии передать `$G0_RUN`, `$G2F_RUN` и остальные. Сохранять весь run directory,
+а не один summary; отчёты писать в `results/remote/reports`, вне подписанного run.
+При сбое сохранять failed manifest и логи, не удалять отрицательные результаты.
+Полного resume внутри Phase II оптимизации нет: не обещать продолжение с последнего
+шага. Не менять код/среду посреди серии, не запускать большой grid автоматически.
+Launcher не содержит SLURM account/partition/time: получить allocation штатным
+способом кластера, затем выполнять команды внутри него; `nohup` не заменяет scheduler.
