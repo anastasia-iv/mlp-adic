@@ -173,6 +173,9 @@ J mod p; RREF над F_p логирует rank и solvability. Свободны�
 Если следующий шаг затронул бы замороженные parameter digits, lift также
 отвергается. Равные текущим параметрам предложения логируются отдельно от
 действительно принятых изменений (`unchanged_proposals`).
+Native loss сначала суммирует integer mismatch counts и делит один раз:
+равные рациональные ошибки не создают ложных «улучшений» из-за разного порядка
+округления по уровням (отдельный regression test для N=90,L=3).
 
 Native STE имеет точный integer forward objective и real modular-polynomial
 residue-MSE surrogate backward. Это не p-adic derivative и не градиент

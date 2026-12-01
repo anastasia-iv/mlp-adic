@@ -17,9 +17,16 @@ def sync(device):
 def losses(predictions, targets, ring):
     # Same exact forward objective for all native search methods, including
     # STE selection. Real-valued averaging is external to native forward.
-    return torch.stack([(predictions.remainder(ring.p**k) != targets.remainder(ring.p**k))
-                        .any(-1).to(torch.float64).mean(-1)
-                        for k in range(1, ring.precision+1)]).mean(0)
+    denominator = predictions.shape[1]*ring.precision
+    if not 0 < denominator <= 2**53:
+        raise ValueError("objective counts must be nonempty and exactly representable in float64")
+    # Accumulate mismatches as integers and divide ONCE. Averaging rounded
+    # level fractions can invent strict improvements between equal rational
+    # losses (e.g. counts [0,0,5] and [0,1,4] at N=90,L=3).
+    counts = torch.stack([(predictions.remainder(ring.p**k) != targets.remainder(ring.p**k))
+                          .any(-1).sum(-1, dtype=torch.int64)
+                          for k in range(1, ring.precision+1)]).sum(0)
+    return counts.to(torch.float64)/denominator
 
 
 def replace_digit(value, p, level, digit):

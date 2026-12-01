@@ -218,6 +218,16 @@ class Phase2Tests(unittest.TestCase):
         self.assertEqual(report["first_error_time"], [None, None])
         self.assertEqual(report["max_t_padic_error"], [0, 0])
 
+    def test_equal_rational_prefix_losses_do_not_create_false_improvements(self):
+        from padic_nn.phase2.search import losses
+        predictions = torch.zeros((2, 90, 1), dtype=torch.int64)
+        predictions[0, :5, 0] = 9       # counts [0,0,5]
+        predictions[1, 0, 0] = 3
+        predictions[1, 1:4, 0] = 9     # counts [0,1,4]
+        values = losses(predictions, torch.zeros((90, 1), dtype=torch.int64), ModRing(3, 3))
+        self.assertEqual(float(values[0]), 5/270)
+        self.assertEqual(float(values[0]), float(values[1]))
+
     def test_controls_mlp_gru_lowbit_cpu(self):
         from padic_nn.phase2.data import sequence_data
         from padic_nn.phase2.controls import fit_control
