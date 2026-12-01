@@ -1,5 +1,11 @@
 # Native p-adic neural-network experiments
 
+Stage II code is prepared on `experiment/native-padic-stage2` from immutable
+pilot `cbd97cd`. **No GPU experiments have been run for Stage II.** See the
+[cluster instructions and mathematical audit](docs/stage2_cluster.md) for
+G0–G5 configurations, CPU checks and the `CUDA_VISIBLE_DEVICES=1` launcher.
+GPU training requires a passing device/software-specific G0 certificate.
+
 This branch contains an exact, finite-precision research implementation of
 neural-network building blocks over
 

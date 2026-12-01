@@ -1,0 +1,11 @@
+stage: G0
+baseline_sha: cbd97cde33499c8277b768261625709f5dac72fc
+backends: [safe, triton]
+# Only used with explicit --benchmark, AFTER correctness passes.
+moduli: [16, 243, 256]
+batches: [128]
+widths: [64]
+depths: [2]
+candidates: [1, 8]
+warmup: 5
+repeats: 20

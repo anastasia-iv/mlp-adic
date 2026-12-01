@@ -1,0 +1,22 @@
+stage: G5
+baseline_sha: cbd97cde33499c8277b768261625709f5dac72fc
+backend: triton
+seeds: [71, 72, 73, 74, 75]
+dataset_path: datasets/iris/iris.data
+budget: {exact_forwards: 2048, wall_seconds: 120, candidate_batch: 16}
+optimizers: [population]
+controls: [real_mlp, lowbit_ste]
+control_losses: [digit_ce, residue_mse]
+cases:
+  - p: 2
+    L: 4
+    student: {family: gated, input_width: 4, width: 16, depth: 2}
+    encodings: [canonical, reverse_digits]
+  - p: 3
+    L: 3
+    student: {family: gated, input_width: 4, width: 16, depth: 2}
+    encodings: [canonical, reverse_digits]
+  - p: 5
+    L: 3
+    student: {family: gated, input_width: 4, width: 16, depth: 2}
+    encodings: [canonical, reverse_digits]

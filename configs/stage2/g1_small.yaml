@@ -1,0 +1,31 @@
+stage: G1
+baseline_sha: cbd97cde33499c8277b768261625709f5dac72fc
+backend: triton
+seeds: [71, 72, 73, 74, 75]
+counts: [128, 64, 64]
+budget: {exact_forwards: 2048, candidate_batch: 16}
+optimizers: [population]
+initializations: [random, near_teacher]
+controls: [real_mlp, lowbit_ste]
+control_losses: [digit_ce, residue_mse]
+# Change one axis only. q^input_dim=256, fully covered, disjoint inputs.
+# Never discard a teacher or seed for being constant/difficult.
+cases:
+  - p: 2
+    L: 4
+    teacher: {family: gated, input_width: 2, width: 16, depth: 2}
+    students:
+      - {family: gated, input_width: 2, width: 16, depth: 2}
+      - {family: affine, input_width: 2, width: 1, depth: 1}
+      - {family: scalar, input_width: 2, width: 16, depth: 2}
+      - {family: polynomial, input_width: 2, width: 2209, depth: 1}
+  - p: 2
+    L: 4
+    teacher: {family: gated, input_width: 2, width: 16, depth: 4}
+  - p: 2
+    L: 4
+    teacher: {family: digit, input_width: 2, width: 16, depth: 1}
+  - p: 3
+    L: 3
+    teacher: {family: polynomial, input_width: 2, width: 16, depth: 1}
+    stratum: sparse

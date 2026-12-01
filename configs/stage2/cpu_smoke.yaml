@@ -1,0 +1,14 @@
+stage: G2
+baseline_sha: cbd97cde33499c8277b768261625709f5dac72fc
+smoke_only: true
+backend: safe
+seeds: [71]
+counts: [8, 4, 4]
+budget: {exact_forwards: 48, candidate_batch: 4}
+optimizers: [coordinate_digit, block_digit, population, jacobian, ste]
+initializations: [random, near_teacher]
+controls: []
+cases:
+  - p: 2
+    L: 2
+    teacher: {family: gated, input_width: 2, width: 2, depth: 1}

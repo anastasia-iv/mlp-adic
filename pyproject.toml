@@ -13,6 +13,8 @@ dependencies = []
 torch = ["torch>=2.1"]
 plots = ["matplotlib>=3.7"]
 test = ["pytest>=8", "hypothesis>=6"]
+stage2 = ["torch>=2.6", "PyYAML>=6.0", "numpy>=1.26"]
+# Triton is optional and CUDA/Linux-specific; see docs/stage2_cluster.md.
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,0 +1,11 @@
+stage: G0
+baseline_sha: cbd97cde33499c8277b768261625709f5dac72fc
+backends: [triton]
+# Later systems sweep only. Not part of default launch.
+moduli: [16, 64, 256, 243]
+batches: [128, 1024, 4096]
+widths: [64, 128, 256, 512]
+depths: [2, 4]
+candidates: [1, 8]
+warmup: 5
+repeats: 30

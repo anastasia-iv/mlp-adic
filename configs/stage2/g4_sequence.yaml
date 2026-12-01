@@ -1,0 +1,31 @@
+stage: G4
+baseline_sha: cbd97cde33499c8277b768261625709f5dac72fc
+backend: triton
+seeds: [71, 72, 73, 74, 75]
+counts: [8, 4, 4]
+budget: {exact_forwards: 4096, candidate_batch: 16}
+optimizers: [population]
+controls: [real_mlp, real_gru, lowbit_ste]
+cases:
+  - p: 2
+    L: 4
+    length: 16
+    transition: bilinear
+    disjoint_pairs: false
+    students:
+      - {family: affine, input_width: 2, width: 1, depth: 1}
+      - {family: scalar, input_width: 2, width: 16, depth: 2}
+      - {family: gated, input_width: 2, width: 16, depth: 2}
+      - {family: digit, input_width: 2, width: 16, depth: 1}
+  - p: 3
+    L: 3
+    length: 64
+    transition: nonlinear
+    students:
+      - {family: gated, input_width: 2, width: 16, depth: 2}
+  - p: 3
+    L: 3
+    length: 256
+    transition: nonlinear
+    students:
+      - {family: gated, input_width: 2, width: 16, depth: 2}

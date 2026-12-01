@@ -1,0 +1,4 @@
+stage: G0
+baseline_sha: cbd97cde33499c8277b768261625709f5dac72fc
+smoke_only: true
+backends: [safe]

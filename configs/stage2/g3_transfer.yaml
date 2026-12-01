@@ -1,0 +1,15 @@
+stage: G3
+baseline_sha: cbd97cde33499c8277b768261625709f5dac72fc
+backend: triton
+seeds: [71, 72, 73, 74, 75]
+counts: [128, 64, 64]
+budget: {exact_forwards: 8192, candidate_batch: 16}
+optimizers: [population]
+variants: [scratch, freeze_zero, freeze_random, reopt_random, independent]
+cases:
+  - p: 2
+    levels: [2, 4, 8]
+    teacher: {family: gated, input_width: 2, width: 16, depth: 2}
+  - p: 3
+    levels: [2, 3, 5]
+    teacher: {family: gated, input_width: 2, width: 16, depth: 2}
