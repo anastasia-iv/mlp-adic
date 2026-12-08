@@ -1,0 +1,10 @@
+probe: padic
+task: cophenetic
+p: 2
+L: 4
+rank: 8
+layer: 0
+seed: 0
+epochs: 3
+lr: 0.01
+primary: depth_mae

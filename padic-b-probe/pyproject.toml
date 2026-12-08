@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "padic-b-probe"
+version = "0.1.0"
+description = "Frozen representation probing with exact finite p-adic address objectives"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6", "numpy>=1.26", "PyYAML>=6"]
+
+[project.optional-dependencies]
+extract = ["transformers>=4.45,<6", "huggingface-hub>=0.26", "safetensors>=0.4"]
+test = ["pytest>=8"]
+plots = ["matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests/reference"]

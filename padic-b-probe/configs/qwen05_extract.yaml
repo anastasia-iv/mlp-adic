@@ -1,0 +1,10 @@
+model: Qwen/Qwen2.5-0.5B
+revision: 060db6499f32faf8b98477b0a26969ef7d8b9987
+dataset: data/ud-ewt-r2.19
+layers: null  # seven uniformly spaced valid HF tuple indices, read actual config
+pooling: last
+batch_size: 1
+max_sentences_per_split: 250  # <=1000 total including calibration; NOT full UD
+seed: 0
+untrained: false
+audit_atol: 0.0005

@@ -1,0 +1,6 @@
+/results/
+/data/
+/cache/
+/external/
+*.pt
+*.npz

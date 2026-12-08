@@ -1,0 +1,7 @@
+probe: hewitt_manning
+task: graph_path
+rank: 16
+layer: 12
+seed: 0
+epochs: 20
+primary: mse

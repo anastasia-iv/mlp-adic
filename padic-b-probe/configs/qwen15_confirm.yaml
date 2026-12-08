@@ -1,0 +1,11 @@
+# Use only after locking the method/hyperparameters on 0.5B validation.
+model: Qwen/Qwen2.5-1.5B
+revision: 8faed761d45a263340a0528343f099c05c9a4323
+dataset: data/ud-ewt-r2.19
+layers: null
+pooling: last
+batch_size: 1
+max_sentences_per_split: null  # full retained corpus; explicit budget decision
+seed: 0
+untrained: false
+audit_atol: 0.0005

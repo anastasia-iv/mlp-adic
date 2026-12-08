@@ -1,0 +1,8 @@
+layers: null
+seeds: [0, 1, 2]
+representations: [hidden, random, shuffle, position]
+normalization: standard
+method: single
+min_words: 3
+max_words: 80
+max_triplets: 2048

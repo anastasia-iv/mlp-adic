@@ -1,0 +1,10 @@
+probe: poincare
+task: cophenetic
+p: 2
+L: 8
+rank: 16
+layer: 12
+seed: 0
+epochs: 20
+weight_decay: 0.0001
+primary: depth_mae

@@ -1,0 +1,17 @@
+{
+  "audit_date": "2026-12-08",
+  "repositories": {
+    "structural-probes": {"revision": "ad37b02431c8f9b6276bbd5eb624873a4cfac3c5", "license": "Apache-2.0", "integration": "independent formula implementation; graph-path squared L2 and original sentence-normalized L1"},
+    "PoincareProbe": {"revision": "1a088d67b204780dba812366ecf6441fa5f7c565", "license": "no root license found; GitHub license endpoint returned 404", "integration": "NO vendoring/import; independent curvature -1 expmap/distance adaptation with matched parameters"},
+    "description-length-probing": {"revision": "2696af04226cff191eff265dbed0744512bad7b5", "integration": "literature only; MDL not implemented"},
+    "UD_English-EWT": {"revision": "6b021622f3ab7902730f313fa5955a8b8cdd52b8", "release": "r2.19", "license": "CC-BY-SA-4.0"},
+    "Qwen2.5-0.5B": {"revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"},
+    "Qwen2.5-1.5B": {"revision": "8faed761d45a263340a0528343f099c05c9a4323"}
+  },
+  "files": [
+    {"url": "https://raw.githubusercontent.com/john-hewitt/structural-probes/ad37b02431c8f9b6276bbd5eb624873a4cfac3c5/structural-probes/probe.py", "sha256": "4657fc52ad7f1a4d1369226864f6148961e5240a92772982314b7cc8d269bf9f"},
+    {"url": "https://raw.githubusercontent.com/john-hewitt/structural-probes/ad37b02431c8f9b6276bbd5eb624873a4cfac3c5/structural-probes/loss.py", "sha256": "f3862149b170e95cfcf6004a93493e5424dd9c82ac77391a55c04e6a1193b515"},
+    {"url": "https://raw.githubusercontent.com/john-hewitt/structural-probes/ad37b02431c8f9b6276bbd5eb624873a4cfac3c5/LICENSE", "sha256": "ef28ae751e530cdd0c2cd7dcba01af8c525e1bdeb771d8d5c774aa3e09235a84"},
+    {"url": "https://raw.githubusercontent.com/FranxYao/PoincareProbe/1a088d67b204780dba812366ecf6441fa5f7c565/SyntaxProbe/probe/hyper.py", "sha256": "e7193cd99243c4c4cd336c11f35d8df494380508ed20c75b8fc533d7502b02c0"}
+  ]
+}
