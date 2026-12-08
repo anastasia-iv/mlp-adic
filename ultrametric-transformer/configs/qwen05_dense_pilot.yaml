@@ -1,0 +1,10 @@
+stage: pilot
+model_id: Qwen/Qwen2.5-0.5B
+data_dir: data_cache/qwen05
+mode: dense_selected
+layers: [0, 6, 12, 18, 23]
+optimizer: ultra_adamw
+tree: natural_rope
+operator: hierarchical
+token_budget: 2097152
+pilot_lr_candidates: [0.00003, 0.0001, 0.0003]

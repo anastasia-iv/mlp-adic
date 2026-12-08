@@ -1,0 +1,13 @@
+stage: pilot
+model_id: Qwen/Qwen2.5-0.5B
+data_dir: data_cache/qwen05
+mode: dense_selected
+layers: [0, 6, 12, 18, 23]
+optimizer: shampoo
+lr: 0.01
+baseline_options:
+  betas: [0.9, 1.0]
+  precondition_frequency: 10
+  max_preconditioner_dim: 128
+  license_reviewed: false
+token_budget: 2097152

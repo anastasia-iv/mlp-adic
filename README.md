@@ -1,5 +1,10 @@
 # Native p-adic neural-network experiments
 
+New, independent A1 experiment: [ultrametric Transformer-gradient study](ultrametric-transformer/README.md)
+on branch `experiment/ultrametric-transformer-a1`. It uses **real-valued Qwen
+parameters**, not the native finite-ring arithmetic described below. Code and
+CPU regression tests are prepared; no pretrained-Qwen GPU results are claimed.
+
 Stage II code is prepared on `experiment/native-padic-stage2` from immutable
 pilot `cbd97cd`. **No GPU experiments have been run for Stage II.** See the
 [cluster instructions and mathematical audit](docs/stage2_cluster.md) for

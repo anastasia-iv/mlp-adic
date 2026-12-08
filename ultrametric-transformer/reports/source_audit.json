@@ -1,0 +1,92 @@
+{
+  "audit_date": "2026-12-01",
+  "external_optimizer_code_executed_by_audit": false,
+  "pinned_baseline_checkouts_rechecked": "2026-12-08",
+  "repositories": {
+    "transformers": {
+      "url": "https://github.com/huggingface/transformers",
+      "requested_ref": "v5.3.0",
+      "commit": "aad13b87ed59f2afcfaebc985f403301887a35fc",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/huggingface/transformers/blob/aad13b87ed59f2afcfaebc985f403301887a35fc/LICENSE"
+    },
+    "peft": {
+      "url": "https://github.com/huggingface/peft",
+      "requested_ref": "v0.18.1",
+      "commit": "e3398fc05c556f64a8e8dc248628bae657107488",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/huggingface/peft/blob/e3398fc05c556f64a8e8dc248628bae657107488/LICENSE"
+    },
+    "accelerate": {
+      "url": "https://github.com/huggingface/accelerate",
+      "requested_ref": "v1.12.0",
+      "commit": "61ff83394592db1052be9e64ab46beb21d794d69",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/huggingface/accelerate/blob/61ff83394592db1052be9e64ab46beb21d794d69/LICENSE"
+    },
+    "SOAP": {
+      "url": "https://github.com/nikhilvyas/SOAP",
+      "requested_ref": "HEAD",
+      "commit": "a1e553530fde97d0e6b307d7c82ac6d38b072340",
+      "license": "MIT",
+      "license_url": "https://github.com/nikhilvyas/SOAP/blob/a1e553530fde97d0e6b307d7c82ac6d38b072340/LICENSE"
+    },
+    "Muon": {
+      "url": "https://github.com/KellerJordan/Muon",
+      "requested_ref": "HEAD",
+      "commit": "f98f1cacc0263b04290753e32be8d498c1efc806",
+      "license": "MIT",
+      "license_url": "https://github.com/KellerJordan/Muon/blob/f98f1cacc0263b04290753e32be8d498c1efc806/LICENSE"
+    },
+    "Shampoo": {
+      "url": "https://github.com/facebookresearch/optimizers",
+      "requested_ref": "HEAD",
+      "commit": "2837ffc80e1b50f325821b53bd6d8ac8247dbae1",
+      "license": "NOASSERTION",
+      "license_url": "https://github.com/facebookresearch/optimizers/blob/2837ffc80e1b50f325821b53bd6d8ac8247dbae1/LICENSE"
+    },
+    "LoRA-RITE": {
+      "url": "https://github.com/gkevinyen5418/LoRA-RITE",
+      "requested_ref": "HEAD",
+      "commit": "d4186b6fedb39300d23c00ce0334db09719da9fc",
+      "license_error": "HTTP Error 404: Not Found"
+    },
+    "RiemanianFinetune": {
+      "url": "https://github.com/Bogachevv/RiemanianFinetune",
+      "requested_ref": "HEAD",
+      "commit": "2d681f8bcd5ed115d30d9b9efe74ceb3b68dfa17",
+      "license_error": "HTTP Error 404: Not Found"
+    },
+    "PoLoRA": {
+      "url": "https://github.com/nikhilgsh/polora",
+      "requested_ref": "HEAD",
+      "commit": "c9c6e2b7d6977213b152b80243189f9515080b48",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/nikhilgsh/polora/blob/c9c6e2b7d6977213b152b80243189f9515080b48/LICENSE"
+    },
+    "lm-evaluation-harness": {
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "requested_ref": "HEAD",
+      "commit": "d6de81643928d653435c431bae19945d41d32520",
+      "license": "MIT",
+      "license_url": "https://github.com/EleutherAI/lm-evaluation-harness/blob/d6de81643928d653435c431bae19945d41d32520/LICENSE.md"
+    }
+  },
+  "hf": {
+    "Qwen/Qwen2.5-0.5B": {
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B"
+    },
+    "Qwen/Qwen2.5-1.5B": {
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B"
+    },
+    "HuggingFaceFW/fineweb-edu": {
+      "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+      "license": "odc-by",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu"
+    }
+  }
+}

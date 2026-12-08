@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultrametric-transformer"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Real-valued hierarchical preconditioning: falsifiable Qwen experiments"
+dependencies = ["torch==2.10.0", "transformers==5.3.0", "peft==0.18.1", "accelerate==1.12.0", "datasets==4.5.0", "PyYAML==6.0.3", "numpy==2.4.3", "safetensors==0.7.0"]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+plots = ["matplotlib>=3.9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

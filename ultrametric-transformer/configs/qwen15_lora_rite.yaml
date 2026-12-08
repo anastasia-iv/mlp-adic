@@ -1,0 +1,16 @@
+stage: exploratory
+model_id: Qwen/Qwen2.5-1.5B
+data_dir: data_cache/qwen15
+mode: train_AB
+rank: 16
+lora_alpha: 32
+layers: [0, 7, 14, 21, 27]
+optimizer: lora_rite
+weight_decay: 0.0
+clip_grad_norm: 0.0
+baseline_options:
+  betas: [0.9, 0.999]
+  relative_epsilon: false
+  clip_unmagnified_grad: 1.0
+  license_reviewed: false
+token_budget: 2097152

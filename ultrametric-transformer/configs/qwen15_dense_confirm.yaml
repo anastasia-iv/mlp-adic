@@ -1,0 +1,10 @@
+stage: confirm
+model_id: Qwen/Qwen2.5-1.5B
+data_dir: data_cache/qwen15
+mode: dense_selected
+layers: [0, 7, 14, 21, 27]
+optimizer: ultra_adamw
+tree: balanced_gradient_tree
+token_budget: 10485760
+warmup_tokens: 524288
+confirm_seeds: [71, 72, 73]

@@ -1,0 +1,9 @@
+stage: diagnostic
+model_id: Qwen/Qwen2.5-0.5B
+data_dir: data_cache/qwen05
+layers: [0, 6, 12, 18, 23]
+optimizer: adamw
+token_budget: 2097152
+diagnostic_checkpoints: [0, 100, 200]
+calibration_examples: 32
+eval_interval: 100

@@ -1,0 +1,10 @@
+stage: exploratory
+model_id: Qwen/Qwen2.5-1.5B
+data_dir: data_cache/qwen15
+mode: fixed_A
+rank: 16
+lora_alpha: 32
+layers: [0, 7, 14, 21, 27]
+optimizer: ultra_adamw
+tree: balanced_gradient_tree
+token_budget: 2097152
