@@ -1,0 +1,4 @@
+stage: C-E0
+primes: [2, 3, 5]
+reference: tests/reference/c_kv_math_oracle.py
+note: "verify_math.py runs the complete test suite; GPU parity requires --cuda"

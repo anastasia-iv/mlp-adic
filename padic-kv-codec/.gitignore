@@ -1,0 +1,6 @@
+/runs/
+/data/
+/external/
+/model_cache/
+*.pt
+*.npz

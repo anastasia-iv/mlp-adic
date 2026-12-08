@@ -1,0 +1,4 @@
+stage: C-E7
+status: gated_until_positive_pretrained_pareto_signal
+backend: unfused_torch_reference_only
+reason: Do not benchmark a nonexistent Triton kernel or promise throughput improvements.

@@ -1,0 +1,15 @@
+capture: runs/capture512
+seed: 0
+max_train_vectors: 4096
+max_validation_vectors: 1024
+codec:
+  kind: c1
+  p: 2
+  L: 4
+  m: 8
+  C: train_max_norm
+  rho: 0.5
+fitting:
+  steps: 100
+  batch_size: 128
+  lr: 0.01

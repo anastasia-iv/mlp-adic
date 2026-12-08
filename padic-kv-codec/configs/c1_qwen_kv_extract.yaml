@@ -1,0 +1,8 @@
+model: Qwen/Qwen2.5-0.5B
+revision: 060db6499f32faf8b98477b0a26969ef7d8b9987
+dtype: bf16
+corpus: data/corpus
+layers: [0, 12]
+max_tokens: 512
+documents_per_split: 8
+seed: 0

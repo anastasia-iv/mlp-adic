@@ -1,0 +1,5 @@
+capture: runs/capture512
+bank: runs/c1_seed0
+k: 4
+split: validation
+max_queries: 32

@@ -1,0 +1,10 @@
+capture: runs/capture512
+bank: runs/c1_seed0
+reference_tokens: 512
+reference_batch: 1
+# Includes selected-layer tables + byte payload + uint8 per-head policy.
+# Does NOT include unselected identity layers, scratch, model or Python objects.
+budget_bytes: 140000
+method: greedy
+max_vectors: 4096
+seed: 0

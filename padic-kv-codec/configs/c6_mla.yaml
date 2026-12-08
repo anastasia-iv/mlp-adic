@@ -1,0 +1,3 @@
+stage: C-E6
+status: blocked_no_validated_true_mla_adapter
+reason: Qwen2.5 is GQA, not MLA; requires genuine latent KV and decoupled RoPE branch.

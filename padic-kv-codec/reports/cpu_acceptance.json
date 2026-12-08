@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "source_hash": "73ef26719bb29e525a98dde3e3994bc9d70303199374824814df6ce3400b2133",
+  "torch": "2.10.0+cu128",
+  "test_counts": {
+    "tests": 100,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "command": [
+    "/home/userme/work_projects/llm-medicine/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-ra",
+    "--tb=short",
+    "/home/userme/study/2026/mlp-adic/padic-kv-codec/tests"
+  ],
+  "cuda_requested": false,
+  "test_CUDA_VISIBLE_DEVICES": "",
+  "environment": {
+    "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "torch": "2.10.0+cu128",
+    "cuda_build": "12.8",
+    "device": "cpu",
+    "source_hash": "73ef26719bb29e525a98dde3e3994bc9d70303199374824814df6ce3400b2133",
+    "CUDA_VISIBLE_DEVICES": "",
+    "packages": {
+      "transformers": "5.3.0",
+      "numpy": "2.4.3",
+      "PyYAML": "6.0.3",
+      "pytest": "9.2.0",
+      "datasets": null
+    },
+    "numerics": {
+      "deterministic_algorithms": false,
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true,
+      "cudnn_deterministic": false
+    },
+    "git_commit": "059f03d0209b11f232ea1c6cc2b250cd023e7705"
+  },
+  "scope": "independent oracle, exact packing, bounded decoder, local attention and tiny RANDOM Qwen API tests; NOT pretrained quality results"
+}

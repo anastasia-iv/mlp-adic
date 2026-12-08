@@ -1,0 +1,64 @@
+{
+  "audit_dates": ["2026-12-08", "2026-12-09"],
+  "scope": "Primary publications and pinned repository metadata/selected source inspection; no upstream GPU reproduction",
+  "oracle": {
+    "provenance": "user-supplied attachments, copied byte-for-byte; no new license invented",
+    "c_kv_math_oracle.py": "c76c00a8da865c81250eac5cd14831a8d74f5844393a6ff45cca88f6dcb77a98",
+    "test_c_kv_math_oracle.py": "8886063c03dfd632fab5d55d7a3d56f19077e427b7adae70a1cacda127cd7a19"
+  },
+  "repositories": [
+    {
+      "repository": "https://github.com/strategist922/kivi",
+      "revision": "6de8e6e50547f9e240b28b17296affe8a2f034b7",
+      "license": "MIT (LICENSE inspected)",
+      "inspected": {
+        "models/llama_kivi.py": "67ca858604a460fcafae018d97c5e420841b1ea7dcce522daf554e2df3af68f1",
+        "LICENSE": "add9ea09ab043685efec19b2ba456d6889b62a128ff43e2eca5d37489fdbf8a8"
+      },
+      "reproduction_status": "not_reproduced"
+    },
+    {
+      "repository": "https://github.com/SqueezeAILab/KVQuant",
+      "revision": "57a238357f0ffe50084670fcd5781c9848f80ea2",
+      "license": "not detected by GitHub repository metadata; deeper license review required before reuse",
+      "inspected": {"README.md": "93e48f117224bfa2861143f83a968c691de1041a4fdf81210784d46db618a3f7"},
+      "reproduction_status": "not_reproduced"
+    },
+    {
+      "repository": "https://github.com/UMass-Embodied-AGI/CommVQ",
+      "revision": "d1f0377429b30ff8933fd0debcbc9c0d4efd06a3",
+      "license": "not detected by GitHub repository metadata; deeper license review required before reuse",
+      "inspected": {"README.md": "351eb665414dc397c90f6195e07e35cd4fa835860387b27e967c17cd298c875b"},
+      "reproduction_status": "not_reproduced"
+    },
+    {
+      "repository": "https://github.com/thu-nics/PM-KVQ",
+      "revision": "c8a2bff80628a3c476c057aa42e13d5e5c55196f",
+      "license": "not detected by GitHub repository metadata; deeper license review required before reuse",
+      "inspected": {"pm_kvq/quantization/methods/kivi/kivi_modeling_qwen2.py": "af287b916381e63bab636d876a433848a6678058f58ec965876483321913fa1c"},
+      "finding": "Qwen2 integration exists, but key_cache API and custom packing/kernel behavior not validated for Transformers 5.3.0",
+      "reproduction_status": "not_reproduced"
+    },
+    {
+      "repository": "https://github.com/NVIDIA/RULER",
+      "revision": "db43f92ff634bbce1c33d1fb15858aec4bba509a",
+      "license": "Apache-2.0 metadata and source notice",
+      "inspected": {"scripts/pred/call_api.py": "949d06ae8a19266c637064c2dd18c7b3d21a0a7064bfc2ac52fe274b84d19e48"},
+      "finding": "JSONL index/input/outputs/pred, optional answer_prefix added to prompt; exporter implemented without importing upstream code",
+      "reproduction_status": "predictions_contract_implemented_benchmark_not_run"
+    },
+    {
+      "repository": "https://github.com/huggingface/transformers",
+      "revision": "aad13b87ed59f2afcfaebc985f403301887a35fc",
+      "version": "5.3.0",
+      "license": "Apache-2.0",
+      "finding": "Installed qwen2 modeling, cache_utils and causal masking API inspected and tested on random tiny model"
+    }
+  ],
+  "models": [
+    {"repository": "Qwen/Qwen2.5-0.5B", "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987", "license_metadata": "apache-2.0", "architecture": "Qwen2 GQA; not MLA", "pretrained_inference_run": false},
+    {"repository": "Qwen/Qwen2.5-1.5B", "revision": "8faed761d45a263340a0528343f099c05c9a4323", "pretrained_inference_run": false}
+  ],
+  "candidate_data_not_downloaded": {"repository": "HuggingFaceFW/fineweb-edu", "subset": "sample-10BT", "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9", "license_metadata": "odc-by", "provenance": "previous ultrametric-transformer source audit; not used by default C-KV local JSONL loader"},
+  "unresolved": ["Exact edition of book title in TZ not established; author arXiv v2 used instead", "TurboQuant author-verified compatible repository not pinned; no community clone treated as official", "GSRQ/PatternKV training and deployments not reproduced", "No full license clearance for copying upstream implementations", "No true MLA adapter or optimized kernel"]
+}

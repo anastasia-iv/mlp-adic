@@ -1,0 +1,9 @@
+model: Qwen/Qwen2.5-0.5B
+revision: 060db6499f32faf8b98477b0a26969ef7d8b9987
+dtype: bf16
+corpus: data/corpus
+bank: runs/c1_seed0
+k: 4
+max_tokens: 512
+max_documents: 8
+split: validation

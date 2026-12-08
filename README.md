@@ -1,5 +1,10 @@
 # Native p-adic neural-network experiments
 
+New C-KV experiment: [progressive real KV coding](padic-kv-codec/README.md) on
+`experiment/progressive-padic-kv`. Independent bounded-decoder/packing core,
+Qwen GQA cache and E0–E5 reference pipeline; no pretrained/GPU results claimed.
+Not native p-adic arithmetic D, not MLA. See its runbook for GPU3 commands.
+
 New, independent A1 experiment: [ultrametric Transformer-gradient study](ultrametric-transformer/README.md)
 on branch `experiment/ultrametric-transformer-a1`. It uses **real-valued Qwen
 parameters**, not the native finite-ring arithmetic described below. Code and
