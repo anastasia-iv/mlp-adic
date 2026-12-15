@@ -1,12 +1,37 @@
-# Native p-adic neural-network experiments
+# mlp-adic
 
-Stage II code is prepared on `experiment/native-padic-stage2` from immutable
-pilot `cbd97cd`. **No GPU experiments have been run for Stage II.** See the
-[cluster instructions and mathematical audit](docs/stage2_cluster.md) for
-G0–G5 configurations, CPU checks and the `CUDA_VISIBLE_DEVICES=1` launcher.
-GPU training requires a passing device/software-specific G0 certificate.
-Copy/paste commands for cloning, setup, every experiment and result collection:
-[remote runbook](docs/stage2_cluster.md#remote-runbook).
+## D · Результаты Stage II
+
+**G0.** На GPU проверен 341 случай, расхождений с эталоном нет.
+
+**G1.** Студент с архитектурой учителя восстанавливал его ответы по обучающим примерам. В таблице приведена средняя точность полного совпадения на тесте по пяти инициализациям.
+
+| Учитель и студент | p, L | Случайные веса | Веса близки к весам учителя |
+|---|---|---:|---:|
+| Gated, 2 блока | 2, 4 | 32,8% | 100% |
+| Gated, 4 блока | 2, 4 | 30,0% | 100% |
+| Digit | 2, 4 | 20,3% | 86,6% |
+| Polynomial | 3, 3 | 11,9% | 77,2% |
+
+Порог G1 требовал ≥90% в каждом из пяти запусков со случайными весами для двух задач при `p=2, L=4`. Его не прошла ни одна задача. G5 на Iris не запускали.
+
+**G2.** Сравнили оптимизаторы при двух бюджетах на одной задаче Gated с двумя блоками. Указана средняя тестовая точность по пяти случайным инициализациям. При замерах времени на GPU параллельно работали другие задачи.
+
+| Оптимизатор | 8 192 прямых прохода | 300 секунд |
+|---|---:|---:|
+| Coordinate | 33,4% | 34,7% |
+| Block | 24,1% | 42,5% |
+| Population | 36,6% | 42,5% |
+| Jacobian | 42,5% | 24,4% |
+| STE | 31,3% | 32,5% |
+
+**G3.** При поэтапном увеличении точности и в контрольных запусках средняя доля точных ответов на последнем уровне составила 1,25–3,44%. Ни один из 50 запусков не достиг заданного порога на валидации.
+
+**G4.** На последовательностях длины 16, 64 и 256 шагов обученные модели воспроизвели полностью 0% тестовых траекторий. Точное вычисление по формуле дало 100%.
+
+[Протокол и запуск G0–G5](docs/stage2_cluster.md#remote-runbook) · [Первый пилот](docs/experiment_report.md)
+
+## Native p-adic neural-network experiments
 
 This branch contains an exact, finite-precision research implementation of
 neural-network building blocks over
