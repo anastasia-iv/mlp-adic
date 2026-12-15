@@ -1,17 +1,12 @@
-# Native p-adic neural-network experiments
+# mlp-adic
 
-New, independent A1 experiment: [ultrametric Transformer-gradient study](ultrametric-transformer/README.md)
-on branch `experiment/ultrametric-transformer-a1`. It uses **real-valued Qwen
-parameters**, not the native finite-ring arithmetic described below. Code and
-CPU regression tests are prepared; no pretrained-Qwen GPU results are claimed.
+[B · Синтаксические деревья](padic-b-probe/README.md) — на валидации минимальную ошибку глубины показал вариант `p=5` (0,406).
 
-Stage II code is prepared on `experiment/native-padic-stage2` from immutable
-pilot `cbd97cd`. **No GPU experiments have been run for Stage II.** See the
-[cluster instructions and mathematical audit](docs/stage2_cluster.md) for
-G0–G5 configurations, CPU checks and the `CUDA_VISIBLE_DEVICES=1` launcher.
-GPU training requires a passing device/software-specific G0 certificate.
-Copy/paste commands for cloning, setup, every experiment and result collection:
-[remote runbook](docs/stage2_cluster.md#remote-runbook).
+[A1 · Градиенты Qwen](https://github.com/anastasia-iv/mlp-adic/blob/experiment/ultrametric-transformer-a1/ultrametric-transformer/README.md) — данные подготовлены, проверка на GPU приостановлена на этапе Stage 0.
+
+[D · Stage II](https://github.com/anastasia-iv/mlp-adic/blob/experiment/native-padic-stage2/README.md) — при случайной инициализации порог точности G1 не достигнут.
+
+## Native p-adic neural-network experiments
 
 This branch contains an exact, finite-precision research implementation of
 neural-network building blocks over
